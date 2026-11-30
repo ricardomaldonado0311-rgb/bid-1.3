@@ -4646,18 +4646,18 @@
     "jacketNumber": "500771",
     "officeName": "Government Publishing and Print Procurement",
     "quoteDueDate": "2026-12-01T11:00:00",
-    "datePosted": "2026-11-30T15:21:40",
+    "datePosted": "2026-11-30T15:47:00",
     "productType": "Pamphlets",
     "title": "PANTEXAN MAGAZINE ",
     "totalQuantity": "4802",
     "shipDeliveryDate": "2026-12-21T00:00:00",
     "enterQuote": "500771",
-    "fRevised": "",
+    "fRevised": " R-1",
     "isJacketStrapped": "false"
    },
    "open": true,
    "last_seen": "11/30/2026",
-   "pdf_hash": "e4d8e609c47c505d",
+   "pdf_hash": "3872430e2500db7f",
    "pdf_lines": null
   },
   "500884": {
