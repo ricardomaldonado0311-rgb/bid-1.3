@@ -13,6 +13,7 @@ on:
 
 permissions:
   contents: write
+  actions: write   # para poder relanzar el bot de GPO si GitHub lo dejó de correr
 
 concurrency:
   group: uni
@@ -24,6 +25,20 @@ jobs:
     timeout-minutes: 40
     steps:
       - uses: actions/checkout@v5
+
+      - name: Vigilar el bot de GPO
+        # GitHub a veces deja de lanzar las revisiones programadas sin avisar.
+        # Si la última revisión de GPO tiene más de 3 horas, se lanza una ahora.
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          last=$(gh run list --workflow monitor.yml --limit 1 --json createdAt -q '.[0].createdAt' || echo "")
+          age=$(( ( $(date -u +%s) - $(date -u -d "${last:-1970-01-01T00:00:00Z}" +%s) ) / 60 ))
+          echo "Última revisión de GPO: $last (hace $age min)"
+          if [ "$age" -gt 180 ]; then
+            echo "GPO lleva más de 3 horas sin correr: la lanzo ahora."
+            gh workflow run monitor.yml --ref main || true
+          fi
 
       - uses: actions/setup-python@v6
         with:

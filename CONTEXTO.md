@@ -43,3 +43,6 @@ Bot en Python que corre en GitHub Actions (repositorio privado `bid-1.3`). Desde
   Forty Niners Stadium Management Company, Superior Court of California County of Monterey.
   No Bonfire (pendientes): norta.procureware.com/Bids (ProcureWare), supplier.ionwave.net (IonWave, link genérico).
 - Ambos workflows hacen commit al mismo repo: el push reintenta con `git pull --rebase` hasta 5 veces.
+- Vigilancia (30-nov-2026): el 30-nov GitHub no lanzó ninguna revisión programada de GPO (Uni sí corrió).
+  Se relanzó a mano y se reactivó el workflow. `uni.yml` ahora revisa la última corrida de GPO y, si tiene
+  más de 3 horas, la lanza con `gh workflow run` (permiso `actions: write`).
