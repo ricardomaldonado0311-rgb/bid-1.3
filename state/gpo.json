@@ -4502,24 +4502,24 @@
   "500886": {
    "first_seen": "11/25/2026",
    "fields": {
-    "id": 1,
+    "id": 9,
     "jobId": 656815,
     "rfqFile": null,
     "jacketNumber": "500886",
     "officeName": "Government Publishing and Print Procurement",
-    "quoteDueDate": "2026-12-01T10:00:00",
-    "datePosted": "2026-11-25T13:15:10",
+    "quoteDueDate": "2026-12-07T10:00:00",
+    "datePosted": "2026-12-03T12:03:22",
     "productType": "Books",
     "title": "WTCHP English Member Handbooks (Multiple Clinics) ",
     "totalQuantity": "5792",
     "shipDeliveryDate": "2026-12-31T00:00:00",
     "enterQuote": "500886",
-    "fRevised": " R-1",
+    "fRevised": " R-2",
     "isJacketStrapped": "false"
    },
-   "open": false,
-   "last_seen": "11/30/2026",
-   "pdf_hash": "19660aa9367bc2aa",
+   "open": true,
+   "last_seen": "12/03/2026",
+   "pdf_hash": "8581e88665d1da27",
    "pdf_lines": null
   },
   "500851": {
@@ -4862,7 +4862,7 @@
     "fRevised": "",
     "isJacketStrapped": "false"
    },
-   "open": true,
+   "open": false,
    "last_seen": "12/03/2026",
    "pdf_hash": "92da8beffe6ddc3f",
    "pdf_lines": null
@@ -4954,7 +4954,7 @@
     "fRevised": " R-1",
     "isJacketStrapped": "false"
    },
-   "open": true,
+   "open": false,
    "last_seen": "12/03/2026",
    "pdf_hash": "d981e3de670b31c0",
    "pdf_lines": null
@@ -5184,7 +5184,7 @@
     "fRevised": "",
     "isJacketStrapped": "false"
    },
-   "open": true,
+   "open": false,
    "last_seen": "12/03/2026",
    "pdf_hash": "5cbacde611a37f5b",
    "pdf_lines": null
@@ -5207,7 +5207,7 @@
     "fRevised": "",
     "isJacketStrapped": "false"
    },
-   "open": true,
+   "open": false,
    "last_seen": "12/03/2026",
    "pdf_hash": "6dece440d9a8291e",
    "pdf_lines": null
@@ -5230,7 +5230,7 @@
     "fRevised": " R-1",
     "isJacketStrapped": "false"
    },
-   "open": true,
+   "open": false,
    "last_seen": "12/03/2026",
    "pdf_hash": "0f8081c16c5e75ff",
    "pdf_lines": null
@@ -5253,7 +5253,7 @@
     "fRevised": "",
     "isJacketStrapped": "false"
    },
-   "open": true,
+   "open": false,
    "last_seen": "12/03/2026",
    "pdf_hash": "5a7e35c81d6a14a5",
    "pdf_lines": null
@@ -5276,7 +5276,7 @@
     "fRevised": "",
     "isJacketStrapped": "false"
    },
-   "open": true,
+   "open": false,
    "last_seen": "12/03/2026",
    "pdf_hash": "9556e06a142f500c",
    "pdf_lines": null
@@ -5299,7 +5299,7 @@
     "fRevised": "",
     "isJacketStrapped": "false"
    },
-   "open": true,
+   "open": false,
    "last_seen": "12/03/2026",
    "pdf_hash": "4e43018fdd0ca7d7",
    "pdf_lines": null
@@ -5307,7 +5307,7 @@
   "500967": {
    "first_seen": "12/02/2026",
    "fields": {
-    "id": 11,
+    "id": 0,
     "jobId": 656911,
     "rfqFile": null,
     "jacketNumber": "500967",
@@ -5330,7 +5330,7 @@
   "500993": {
    "first_seen": "12/02/2026",
    "fields": {
-    "id": 15,
+    "id": 4,
     "jobId": 656937,
     "rfqFile": null,
     "jacketNumber": "500993",
@@ -5391,7 +5391,7 @@
     "fRevised": "",
     "isJacketStrapped": "false"
    },
-   "open": true,
+   "open": false,
    "last_seen": "12/03/2026",
    "pdf_hash": "cc5b10e854868547",
    "pdf_lines": null
@@ -5414,7 +5414,7 @@
     "fRevised": "",
     "isJacketStrapped": "false"
    },
-   "open": true,
+   "open": false,
    "last_seen": "12/03/2026",
    "pdf_hash": "994e891a742c12cd",
    "pdf_lines": null
@@ -5437,7 +5437,7 @@
     "fRevised": "",
     "isJacketStrapped": "false"
    },
-   "open": true,
+   "open": false,
    "last_seen": "12/03/2026",
    "pdf_hash": "eaf4ba807941cedc",
    "pdf_lines": null
@@ -5445,7 +5445,7 @@
   "500981": {
    "first_seen": "12/02/2026",
    "fields": {
-    "id": 14,
+    "id": 3,
     "jobId": 656925,
     "rfqFile": null,
     "jacketNumber": "500981",
@@ -5468,7 +5468,7 @@
   "500925": {
    "first_seen": "12/02/2026",
    "fields": {
-    "id": 18,
+    "id": 7,
     "jobId": 656867,
     "rfqFile": null,
     "jacketNumber": "500925",
@@ -5491,7 +5491,7 @@
   "500910": {
    "first_seen": "12/03/2026",
    "fields": {
-    "id": 12,
+    "id": 1,
     "jobId": 656852,
     "rfqFile": null,
     "jacketNumber": "500910",
@@ -5514,7 +5514,7 @@
   "500944": {
    "first_seen": "12/03/2026",
    "fields": {
-    "id": 13,
+    "id": 2,
     "jobId": 656886,
     "rfqFile": null,
     "jacketNumber": "500944",
@@ -5537,7 +5537,7 @@
   "462221": {
    "first_seen": "12/03/2026",
    "fields": {
-    "id": 16,
+    "id": 5,
     "jobId": 653774,
     "rfqFile": null,
     "jacketNumber": "462221",
@@ -5560,7 +5560,7 @@
   "500866": {
    "first_seen": "12/03/2026",
    "fields": {
-    "id": 17,
+    "id": 6,
     "jobId": 656796,
     "rfqFile": null,
     "jacketNumber": "500866",
@@ -5583,7 +5583,7 @@
   "500990": {
    "first_seen": "12/03/2026",
    "fields": {
-    "id": 19,
+    "id": 10,
     "jobId": 656933,
     "rfqFile": null,
     "jacketNumber": "500990",
@@ -5601,6 +5601,167 @@
    "open": true,
    "last_seen": "12/03/2026",
    "pdf_hash": "ce6167475b1cc3de",
+   "pdf_lines": null
+  },
+  "501024": {
+   "first_seen": "12/03/2026",
+   "fields": {
+    "id": 8,
+    "jobId": 656972,
+    "rfqFile": null,
+    "jacketNumber": "501024",
+    "officeName": "Government Publishing and Print Procurement",
+    "quoteDueDate": "2026-12-04T13:00:00",
+    "datePosted": "2026-12-03T10:49:56",
+    "productType": "Other",
+    "title": "Situk River Outfitter Guide Registration Cards ",
+    "totalQuantity": "1210",
+    "shipDeliveryDate": "2026-12-31T00:00:00",
+    "enterQuote": "501024",
+    "fRevised": "",
+    "isJacketStrapped": "false"
+   },
+   "open": true,
+   "last_seen": "12/03/2026",
+   "pdf_hash": "ce6ede77cf6f111a",
+   "pdf_lines": null
+  },
+  "501032": {
+   "first_seen": "12/03/2026",
+   "fields": {
+    "id": 11,
+    "jobId": 656981,
+    "rfqFile": null,
+    "jacketNumber": "501032",
+    "officeName": "Government Publishing and Print Procurement",
+    "quoteDueDate": "2026-12-07T10:00:00",
+    "datePosted": "2026-12-03T11:10:23",
+    "productType": "Envelopes",
+    "title": "#10 Lower Left Window Envelope - FCSB MNPLS MN ",
+    "totalQuantity": "13000",
+    "shipDeliveryDate": "2026-12-28T00:00:00",
+    "enterQuote": "501032",
+    "fRevised": "",
+    "isJacketStrapped": "false"
+   },
+   "open": true,
+   "last_seen": "12/03/2026",
+   "pdf_hash": "6c7e9a0d7f378ff7",
+   "pdf_lines": null
+  },
+  "501034": {
+   "first_seen": "12/03/2026",
+   "fields": {
+    "id": 12,
+    "jobId": 656984,
+    "rfqFile": null,
+    "jacketNumber": "501034",
+    "officeName": "Government Publishing and Print Procurement",
+    "quoteDueDate": "2026-12-07T10:00:00",
+    "datePosted": "2026-12-03T09:51:16",
+    "productType": "Other",
+    "title": "PERSONALIZED INDUSTRIAL DUCT TAPE ",
+    "totalQuantity": "100",
+    "shipDeliveryDate": "2027-01-15T00:00:00",
+    "enterQuote": "501034",
+    "fRevised": "",
+    "isJacketStrapped": "false"
+   },
+   "open": true,
+   "last_seen": "12/03/2026",
+   "pdf_hash": "f6329e7ba3efba5f",
+   "pdf_lines": null
+  },
+  "501044": {
+   "first_seen": "12/03/2026",
+   "fields": {
+    "id": 13,
+    "jobId": 656994,
+    "rfqFile": null,
+    "jacketNumber": "501044",
+    "officeName": "Government Publishing and Print Procurement",
+    "quoteDueDate": "2026-12-07T10:00:00",
+    "datePosted": "2026-12-03T09:18:57",
+    "productType": "Promotional Items",
+    "title": "NCARNG Beanies",
+    "totalQuantity": "1500",
+    "shipDeliveryDate": "2027-01-29T00:00:00",
+    "enterQuote": "501044",
+    "fRevised": "",
+    "isJacketStrapped": "false"
+   },
+   "open": true,
+   "last_seen": "12/03/2026",
+   "pdf_hash": "8bddd6f00200ea67",
+   "pdf_lines": null
+  },
+  "501045": {
+   "first_seen": "12/03/2026",
+   "fields": {
+    "id": 14,
+    "jobId": 656995,
+    "rfqFile": null,
+    "jacketNumber": "501045",
+    "officeName": "Government Publishing and Print Procurement",
+    "quoteDueDate": "2026-12-07T10:00:00",
+    "datePosted": "2026-12-03T09:25:36",
+    "productType": "Promotional Items",
+    "title": "NCARNG Crew neck sweatshirt",
+    "totalQuantity": "2000",
+    "shipDeliveryDate": "2027-01-29T00:00:00",
+    "enterQuote": "501045",
+    "fRevised": "",
+    "isJacketStrapped": "false"
+   },
+   "open": true,
+   "last_seen": "12/03/2026",
+   "pdf_hash": "a62d6172e6512c83",
+   "pdf_lines": null
+  },
+  "501054": {
+   "first_seen": "12/03/2026",
+   "fields": {
+    "id": 15,
+    "jobId": 657007,
+    "rfqFile": null,
+    "jacketNumber": "501054",
+    "officeName": "Government Publishing and Print Procurement",
+    "quoteDueDate": "2026-12-07T12:00:00",
+    "datePosted": "2026-12-03T11:42:46",
+    "productType": "Promotional Items",
+    "title": "Port Authority 18-Can Backpack ",
+    "totalQuantity": "350",
+    "shipDeliveryDate": "2027-02-16T00:00:00",
+    "enterQuote": "501054",
+    "fRevised": "",
+    "isJacketStrapped": "false"
+   },
+   "open": true,
+   "last_seen": "12/03/2026",
+   "pdf_hash": "40331bb1f5f9d1df",
+   "pdf_lines": null
+  },
+  "501009": {
+   "first_seen": "12/03/2026",
+   "fields": {
+    "id": 16,
+    "jobId": 656957,
+    "rfqFile": null,
+    "jacketNumber": "501009",
+    "officeName": "Government Publishing and Print Procurement",
+    "quoteDueDate": "2026-12-08T10:00:00",
+    "datePosted": "2026-12-03T11:10:51",
+    "productType": "Other",
+    "title": "DOI / OFAS Retractable Banner 2 ",
+    "totalQuantity": "2",
+    "shipDeliveryDate": "2027-01-06T00:00:00",
+    "enterQuote": "501009",
+    "fRevised": "",
+    "isJacketStrapped": "false"
+   },
+   "open": true,
+   "last_seen": "12/03/2026",
+   "pdf_hash": "54dcf599c2a5947d",
    "pdf_lines": null
   }
  },
