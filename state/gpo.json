@@ -3045,7 +3045,7 @@
     "fRevised": " R-1",
     "isJacketStrapped": "false"
    },
-   "open": true,
+   "open": false,
    "last_seen": "12/02/2026",
    "pdf_hash": "f3f9eae7e5958dc0",
    "pdf_lines": null
@@ -4847,7 +4847,7 @@
   "500945": {
    "first_seen": "11/30/2026",
    "fields": {
-    "id": 12,
+    "id": 7,
     "jobId": 656887,
     "rfqFile": null,
     "jacketNumber": "500945",
@@ -4863,7 +4863,7 @@
     "isJacketStrapped": "false"
    },
    "open": true,
-   "last_seen": "12/02/2026",
+   "last_seen": "12/03/2026",
    "pdf_hash": "92da8beffe6ddc3f",
    "pdf_lines": null
   },
@@ -4939,7 +4939,7 @@
   "500952": {
    "first_seen": "12/02/2026",
    "fields": {
-    "id": 7,
+    "id": 2,
     "jobId": 656894,
     "rfqFile": null,
     "jacketNumber": "500952",
@@ -4955,7 +4955,7 @@
     "isJacketStrapped": "false"
    },
    "open": true,
-   "last_seen": "12/02/2026",
+   "last_seen": "12/03/2026",
    "pdf_hash": "d981e3de670b31c0",
    "pdf_lines": null
   },
@@ -5115,7 +5115,7 @@
     "fRevised": "",
     "isJacketStrapped": "false"
    },
-   "open": true,
+   "open": false,
    "last_seen": "12/02/2026",
    "pdf_hash": "11cd2843777de1aa",
    "pdf_lines": null
@@ -5138,7 +5138,7 @@
     "fRevised": "",
     "isJacketStrapped": "false"
    },
-   "open": true,
+   "open": false,
    "last_seen": "12/02/2026",
    "pdf_hash": "c1a0892c589309f6",
    "pdf_lines": null
@@ -5161,7 +5161,7 @@
     "fRevised": "",
     "isJacketStrapped": "false"
    },
-   "open": true,
+   "open": false,
    "last_seen": "12/02/2026",
    "pdf_hash": "b9357a1b16e83b69",
    "pdf_lines": null
@@ -5169,7 +5169,7 @@
   "500946": {
    "first_seen": "12/02/2026",
    "fields": {
-    "id": 5,
+    "id": 0,
     "jobId": 656888,
     "rfqFile": null,
     "jacketNumber": "500946",
@@ -5185,14 +5185,14 @@
     "isJacketStrapped": "false"
    },
    "open": true,
-   "last_seen": "12/02/2026",
+   "last_seen": "12/03/2026",
    "pdf_hash": "5cbacde611a37f5b",
    "pdf_lines": null
   },
   "500950": {
    "first_seen": "12/02/2026",
    "fields": {
-    "id": 6,
+    "id": 1,
     "jobId": 656892,
     "rfqFile": null,
     "jacketNumber": "500950",
@@ -5208,14 +5208,14 @@
     "isJacketStrapped": "false"
    },
    "open": true,
-   "last_seen": "12/02/2026",
+   "last_seen": "12/03/2026",
    "pdf_hash": "6dece440d9a8291e",
    "pdf_lines": null
   },
   "500958": {
    "first_seen": "12/02/2026",
    "fields": {
-    "id": 8,
+    "id": 3,
     "jobId": 656901,
     "rfqFile": null,
     "jacketNumber": "500958",
@@ -5231,14 +5231,14 @@
     "isJacketStrapped": "false"
    },
    "open": true,
-   "last_seen": "12/02/2026",
+   "last_seen": "12/03/2026",
    "pdf_hash": "0f8081c16c5e75ff",
    "pdf_lines": null
   },
   "500949": {
    "first_seen": "12/02/2026",
    "fields": {
-    "id": 13,
+    "id": 8,
     "jobId": 656891,
     "rfqFile": null,
     "jacketNumber": "500949",
@@ -5254,14 +5254,14 @@
     "isJacketStrapped": "false"
    },
    "open": true,
-   "last_seen": "12/02/2026",
+   "last_seen": "12/03/2026",
    "pdf_hash": "5a7e35c81d6a14a5",
    "pdf_lines": null
   },
   "500829": {
    "first_seen": "12/02/2026",
    "fields": {
-    "id": 14,
+    "id": 9,
     "jobId": 656754,
     "rfqFile": null,
     "jacketNumber": "500829",
@@ -5277,14 +5277,14 @@
     "isJacketStrapped": "false"
    },
    "open": true,
-   "last_seen": "12/02/2026",
+   "last_seen": "12/03/2026",
    "pdf_hash": "9556e06a142f500c",
    "pdf_lines": null
   },
   "500849": {
    "first_seen": "12/02/2026",
    "fields": {
-    "id": 15,
+    "id": 10,
     "jobId": 656779,
     "rfqFile": null,
     "jacketNumber": "500849",
@@ -5300,14 +5300,14 @@
     "isJacketStrapped": "false"
    },
    "open": true,
-   "last_seen": "12/02/2026",
+   "last_seen": "12/03/2026",
    "pdf_hash": "4e43018fdd0ca7d7",
    "pdf_lines": null
   },
   "500967": {
    "first_seen": "12/02/2026",
    "fields": {
-    "id": 16,
+    "id": 11,
     "jobId": 656911,
     "rfqFile": null,
     "jacketNumber": "500967",
@@ -5323,14 +5323,14 @@
     "isJacketStrapped": "false"
    },
    "open": true,
-   "last_seen": "12/02/2026",
+   "last_seen": "12/03/2026",
    "pdf_hash": "6a3a703884070ec8",
    "pdf_lines": null
   },
   "500993": {
    "first_seen": "12/02/2026",
    "fields": {
-    "id": 18,
+    "id": 15,
     "jobId": 656937,
     "rfqFile": null,
     "jacketNumber": "500993",
@@ -5346,7 +5346,7 @@
     "isJacketStrapped": "false"
    },
    "open": true,
-   "last_seen": "12/02/2026",
+   "last_seen": "12/03/2026",
    "pdf_hash": "5cde9dec424300ff",
    "pdf_lines": null
   },
@@ -5368,7 +5368,7 @@
     "fRevised": " R-1",
     "isJacketStrapped": "false"
    },
-   "open": true,
+   "open": false,
    "last_seen": "12/02/2026",
    "pdf_hash": "ab972fe995f7b13a",
    "pdf_lines": null
@@ -5376,7 +5376,7 @@
   "501012": {
    "first_seen": "12/02/2026",
    "fields": {
-    "id": 9,
+    "id": 4,
     "jobId": 656960,
     "rfqFile": null,
     "jacketNumber": "501012",
@@ -5392,14 +5392,14 @@
     "isJacketStrapped": "false"
    },
    "open": true,
-   "last_seen": "12/02/2026",
+   "last_seen": "12/03/2026",
    "pdf_hash": "cc5b10e854868547",
    "pdf_lines": null
   },
   "501016": {
    "first_seen": "12/02/2026",
    "fields": {
-    "id": 10,
+    "id": 5,
     "jobId": 656964,
     "rfqFile": null,
     "jacketNumber": "501016",
@@ -5415,14 +5415,14 @@
     "isJacketStrapped": "false"
    },
    "open": true,
-   "last_seen": "12/02/2026",
+   "last_seen": "12/03/2026",
    "pdf_hash": "994e891a742c12cd",
    "pdf_lines": null
   },
   "501025": {
    "first_seen": "12/02/2026",
    "fields": {
-    "id": 11,
+    "id": 6,
     "jobId": 656973,
     "rfqFile": null,
     "jacketNumber": "501025",
@@ -5438,14 +5438,14 @@
     "isJacketStrapped": "false"
    },
    "open": true,
-   "last_seen": "12/02/2026",
+   "last_seen": "12/03/2026",
    "pdf_hash": "eaf4ba807941cedc",
    "pdf_lines": null
   },
   "500981": {
    "first_seen": "12/02/2026",
    "fields": {
-    "id": 17,
+    "id": 14,
     "jobId": 656925,
     "rfqFile": null,
     "jacketNumber": "500981",
@@ -5461,14 +5461,14 @@
     "isJacketStrapped": "false"
    },
    "open": true,
-   "last_seen": "12/02/2026",
+   "last_seen": "12/03/2026",
    "pdf_hash": "24cdc38dc96744d1",
    "pdf_lines": null
   },
   "500925": {
    "first_seen": "12/02/2026",
    "fields": {
-    "id": 19,
+    "id": 18,
     "jobId": 656867,
     "rfqFile": null,
     "jacketNumber": "500925",
@@ -5484,8 +5484,123 @@
     "isJacketStrapped": "false"
    },
    "open": true,
-   "last_seen": "12/02/2026",
+   "last_seen": "12/03/2026",
    "pdf_hash": "3a56edac877b4a33",
+   "pdf_lines": null
+  },
+  "500910": {
+   "first_seen": "12/03/2026",
+   "fields": {
+    "id": 12,
+    "jobId": 656852,
+    "rfqFile": null,
+    "jacketNumber": "500910",
+    "officeName": "Government Publishing and Print Procurement",
+    "quoteDueDate": "2026-12-03T15:00:00",
+    "datePosted": "2026-12-02T13:38:33",
+    "productType": "Pamphlets",
+    "title": "2027 Water Resources Mission Area Monthly Planner",
+    "totalQuantity": "5000",
+    "shipDeliveryDate": "2026-12-30T00:00:00",
+    "enterQuote": "500910",
+    "fRevised": "",
+    "isJacketStrapped": "false"
+   },
+   "open": true,
+   "last_seen": "12/03/2026",
+   "pdf_hash": "e5cb7331f8f8013d",
+   "pdf_lines": null
+  },
+  "500944": {
+   "first_seen": "12/03/2026",
+   "fields": {
+    "id": 13,
+    "jobId": 656886,
+    "rfqFile": null,
+    "jacketNumber": "500944",
+    "officeName": "Government Publishing and Print Procurement",
+    "quoteDueDate": "2026-12-03T17:00:00",
+    "datePosted": "2026-12-02T12:51:25",
+    "productType": "Envelopes",
+    "title": "Envelopes w/DM return address ",
+    "totalQuantity": "25000",
+    "shipDeliveryDate": "2026-12-21T00:00:00",
+    "enterQuote": "500944",
+    "fRevised": "",
+    "isJacketStrapped": "false"
+   },
+   "open": true,
+   "last_seen": "12/03/2026",
+   "pdf_hash": "197bd1db734ffcda",
+   "pdf_lines": null
+  },
+  "462221": {
+   "first_seen": "12/03/2026",
+   "fields": {
+    "id": 16,
+    "jobId": 653774,
+    "rfqFile": null,
+    "jacketNumber": "462221",
+    "officeName": "Government Publishing and Print Procurement",
+    "quoteDueDate": "2026-12-04T11:00:00",
+    "datePosted": "2026-12-02T18:42:09",
+    "productType": "Pamphlets",
+    "title": "NIOB National Park Service Unigrid Brochures (A8) ",
+    "totalQuantity": "3",
+    "shipDeliveryDate": "2027-01-12T00:00:00",
+    "enterQuote": "462221",
+    "fRevised": "",
+    "isJacketStrapped": "false"
+   },
+   "open": true,
+   "last_seen": "12/03/2026",
+   "pdf_hash": "fe6efbab0e1bc00f",
+   "pdf_lines": null
+  },
+  "500866": {
+   "first_seen": "12/03/2026",
+   "fields": {
+    "id": 17,
+    "jobId": 656796,
+    "rfqFile": null,
+    "jacketNumber": "500866",
+    "officeName": "Government Publishing and Print Procurement",
+    "quoteDueDate": "2026-12-04T11:00:00",
+    "datePosted": "2026-12-02T14:38:40",
+    "productType": "Envelopes",
+    "title": "6-1/2 X 9-1/2 brown ",
+    "totalQuantity": "2000",
+    "shipDeliveryDate": "2026-12-30T00:00:00",
+    "enterQuote": "500866",
+    "fRevised": "",
+    "isJacketStrapped": "false"
+   },
+   "open": true,
+   "last_seen": "12/03/2026",
+   "pdf_hash": "30da9fb7c7f181a6",
+   "pdf_lines": null
+  },
+  "500990": {
+   "first_seen": "12/03/2026",
+   "fields": {
+    "id": 19,
+    "jobId": 656933,
+    "rfqFile": null,
+    "jacketNumber": "500990",
+    "officeName": "Government Publishing and Print Procurement",
+    "quoteDueDate": "2026-12-07T10:00:00",
+    "datePosted": "2026-12-03T08:25:59",
+    "productType": "Forms",
+    "title": "SWR SIP WATERMARK PAPER-LEGAL SIZE REQUEST-NOVEMBER ",
+    "totalQuantity": "18000",
+    "shipDeliveryDate": "2027-01-05T00:00:00",
+    "enterQuote": "500990",
+    "fRevised": "",
+    "isJacketStrapped": "true"
+   },
+   "open": true,
+   "last_seen": "12/03/2026",
+   "pdf_hash": "ce6167475b1cc3de",
    "pdf_lines": null
   }
  },
