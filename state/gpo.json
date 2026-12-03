@@ -3789,24 +3789,24 @@
   "472208": {
    "first_seen": "11/20/2026",
    "fields": {
-    "id": 4,
+    "id": 21,
     "jobId": 656760,
     "rfqFile": null,
     "jacketNumber": "472208",
     "officeName": "Government Publishing and Print Procurement",
-    "quoteDueDate": "2026-11-24T12:00:00",
-    "datePosted": "2026-11-20T16:12:44",
+    "quoteDueDate": "2026-12-07T14:00:00",
+    "datePosted": "2026-12-03T14:02:20",
     "productType": "Other",
     "title": "PVC-patch outerwear, quarter-zips and polos ",
     "totalQuantity": "1200",
-    "shipDeliveryDate": "2027-02-15T00:00:00",
+    "shipDeliveryDate": "2027-02-26T00:00:00",
     "enterQuote": "472208",
-    "fRevised": "",
+    "fRevised": " R-1",
     "isJacketStrapped": "false"
    },
-   "open": false,
-   "last_seen": "11/24/2026",
-   "pdf_hash": "937f69c2cdc09d58",
+   "open": true,
+   "last_seen": "12/03/2026",
+   "pdf_hash": "9f8ce70e6d7ac312",
    "pdf_lines": null
   },
   "500835": {
@@ -4502,7 +4502,7 @@
   "500886": {
    "first_seen": "11/25/2026",
    "fields": {
-    "id": 9,
+    "id": 10,
     "jobId": 656815,
     "rfqFile": null,
     "jacketNumber": "500886",
@@ -4732,24 +4732,24 @@
   "500926": {
    "first_seen": "11/30/2026",
    "fields": {
-    "id": 10,
+    "id": 6,
     "jobId": 656868,
     "rfqFile": null,
     "jacketNumber": "500926",
     "officeName": "Government Publishing and Print Procurement",
-    "quoteDueDate": "2026-12-01T12:00:00",
-    "datePosted": "2026-11-30T10:40:59",
+    "quoteDueDate": "2026-12-04T12:00:00",
+    "datePosted": "2026-12-03T12:43:53",
     "productType": "Pamphlets",
     "title": "Nixon Presidential Library and Museum Brochure - Revised ",
     "totalQuantity": "50002",
-    "shipDeliveryDate": "2027-01-04T00:00:00",
+    "shipDeliveryDate": "2027-01-22T00:00:00",
     "enterQuote": "500926",
-    "fRevised": "",
+    "fRevised": " R-1",
     "isJacketStrapped": "false"
    },
-   "open": false,
-   "last_seen": "11/30/2026",
-   "pdf_hash": "ebf36d2ddd2ef410",
+   "open": true,
+   "last_seen": "12/03/2026",
+   "pdf_hash": "1126bad2057c5a0c",
    "pdf_lines": null
   },
   "500917": {
@@ -5322,7 +5322,7 @@
     "fRevised": "",
     "isJacketStrapped": "false"
    },
-   "open": true,
+   "open": false,
    "last_seen": "12/03/2026",
    "pdf_hash": "6a3a703884070ec8",
    "pdf_lines": null
@@ -5330,7 +5330,7 @@
   "500993": {
    "first_seen": "12/02/2026",
    "fields": {
-    "id": 4,
+    "id": 2,
     "jobId": 656937,
     "rfqFile": null,
     "jacketNumber": "500993",
@@ -5445,7 +5445,7 @@
   "500981": {
    "first_seen": "12/02/2026",
    "fields": {
-    "id": 3,
+    "id": 1,
     "jobId": 656925,
     "rfqFile": null,
     "jacketNumber": "500981",
@@ -5468,7 +5468,7 @@
   "500925": {
    "first_seen": "12/02/2026",
    "fields": {
-    "id": 7,
+    "id": 5,
     "jobId": 656867,
     "rfqFile": null,
     "jacketNumber": "500925",
@@ -5506,7 +5506,7 @@
     "fRevised": "",
     "isJacketStrapped": "false"
    },
-   "open": true,
+   "open": false,
    "last_seen": "12/03/2026",
    "pdf_hash": "e5cb7331f8f8013d",
    "pdf_lines": null
@@ -5514,7 +5514,7 @@
   "500944": {
    "first_seen": "12/03/2026",
    "fields": {
-    "id": 2,
+    "id": 0,
     "jobId": 656886,
     "rfqFile": null,
     "jacketNumber": "500944",
@@ -5537,7 +5537,7 @@
   "462221": {
    "first_seen": "12/03/2026",
    "fields": {
-    "id": 5,
+    "id": 3,
     "jobId": 653774,
     "rfqFile": null,
     "jacketNumber": "462221",
@@ -5560,7 +5560,7 @@
   "500866": {
    "first_seen": "12/03/2026",
    "fields": {
-    "id": 6,
+    "id": 4,
     "jobId": 656796,
     "rfqFile": null,
     "jacketNumber": "500866",
@@ -5583,7 +5583,7 @@
   "500990": {
    "first_seen": "12/03/2026",
    "fields": {
-    "id": 10,
+    "id": 11,
     "jobId": 656933,
     "rfqFile": null,
     "jacketNumber": "500990",
@@ -5606,7 +5606,7 @@
   "501024": {
    "first_seen": "12/03/2026",
    "fields": {
-    "id": 8,
+    "id": 7,
     "jobId": 656972,
     "rfqFile": null,
     "jacketNumber": "501024",
@@ -5629,7 +5629,7 @@
   "501032": {
    "first_seen": "12/03/2026",
    "fields": {
-    "id": 11,
+    "id": 12,
     "jobId": 656981,
     "rfqFile": null,
     "jacketNumber": "501032",
@@ -5652,7 +5652,7 @@
   "501034": {
    "first_seen": "12/03/2026",
    "fields": {
-    "id": 12,
+    "id": 13,
     "jobId": 656984,
     "rfqFile": null,
     "jacketNumber": "501034",
@@ -5675,7 +5675,7 @@
   "501044": {
    "first_seen": "12/03/2026",
    "fields": {
-    "id": 13,
+    "id": 15,
     "jobId": 656994,
     "rfqFile": null,
     "jacketNumber": "501044",
@@ -5698,7 +5698,7 @@
   "501045": {
    "first_seen": "12/03/2026",
    "fields": {
-    "id": 14,
+    "id": 16,
     "jobId": 656995,
     "rfqFile": null,
     "jacketNumber": "501045",
@@ -5721,7 +5721,7 @@
   "501054": {
    "first_seen": "12/03/2026",
    "fields": {
-    "id": 15,
+    "id": 19,
     "jobId": 657007,
     "rfqFile": null,
     "jacketNumber": "501054",
@@ -5744,7 +5744,7 @@
   "501009": {
    "first_seen": "12/03/2026",
    "fields": {
-    "id": 16,
+    "id": 23,
     "jobId": 656957,
     "rfqFile": null,
     "jacketNumber": "501009",
@@ -5762,6 +5762,190 @@
    "open": true,
    "last_seen": "12/03/2026",
    "pdf_hash": "54dcf599c2a5947d",
+   "pdf_lines": null
+  },
+  "501033": {
+   "first_seen": "12/03/2026",
+   "fields": {
+    "id": 8,
+    "jobId": 656982,
+    "rfqFile": null,
+    "jacketNumber": "501033",
+    "officeName": "Government Publishing and Print Procurement",
+    "quoteDueDate": "2026-12-04T13:00:00",
+    "datePosted": "2026-12-03T12:14:06",
+    "productType": "Forms",
+    "title": "P60008- TRM Tool ",
+    "totalQuantity": "1",
+    "shipDeliveryDate": "2027-01-29T00:00:00",
+    "enterQuote": "501033",
+    "fRevised": "",
+    "isJacketStrapped": "false"
+   },
+   "open": true,
+   "last_seen": "12/03/2026",
+   "pdf_hash": "428017c1463787cb",
+   "pdf_lines": null
+  },
+  "501037": {
+   "first_seen": "12/03/2026",
+   "fields": {
+    "id": 9,
+    "jobId": 656986,
+    "rfqFile": null,
+    "jacketNumber": "501037",
+    "officeName": "Government Publishing and Print Procurement",
+    "quoteDueDate": "2026-12-04T13:00:00",
+    "datePosted": "2026-12-03T12:21:20",
+    "productType": "Other",
+    "title": "COARNG / Light-weight, six-panel athletic performance baseball-style cap ",
+    "totalQuantity": "1",
+    "shipDeliveryDate": "2027-01-29T00:00:00",
+    "enterQuote": "501037",
+    "fRevised": "",
+    "isJacketStrapped": "false"
+   },
+   "open": true,
+   "last_seen": "12/03/2026",
+   "pdf_hash": "aac122f9610118f1",
+   "pdf_lines": null
+  },
+  "501035": {
+   "first_seen": "12/03/2026",
+   "fields": {
+    "id": 14,
+    "jobId": 656983,
+    "rfqFile": null,
+    "jacketNumber": "501035",
+    "officeName": "Government Publishing and Print Procurement",
+    "quoteDueDate": "2026-12-07T10:00:00",
+    "datePosted": "2026-12-03T13:07:01",
+    "productType": "Envelopes",
+    "title": "IMF 11621 BROWN ENV DEC26 ",
+    "totalQuantity": "1000",
+    "shipDeliveryDate": "2026-12-30T00:00:00",
+    "enterQuote": "501035",
+    "fRevised": "",
+    "isJacketStrapped": "false"
+   },
+   "open": true,
+   "last_seen": "12/03/2026",
+   "pdf_hash": "0653333eff54f6ed",
+   "pdf_lines": null
+  },
+  "500929": {
+   "first_seen": "12/03/2026",
+   "fields": {
+    "id": 17,
+    "jobId": 656871,
+    "rfqFile": null,
+    "jacketNumber": "500929",
+    "officeName": "Government Publishing and Print Procurement",
+    "quoteDueDate": "2026-12-07T11:00:00",
+    "datePosted": "2026-12-03T12:16:02",
+    "productType": "Envelopes",
+    "title": "ENVELOPE, SECURITY WHITE PRINTED WINDOW 4 1/8 X 9 1/2 ",
+    "totalQuantity": "12500",
+    "shipDeliveryDate": "2026-12-21T00:00:00",
+    "enterQuote": "500929",
+    "fRevised": "",
+    "isJacketStrapped": "false"
+   },
+   "open": true,
+   "last_seen": "12/03/2026",
+   "pdf_hash": "a825a6a807fb7f4c",
+   "pdf_lines": null
+  },
+  "501018": {
+   "first_seen": "12/03/2026",
+   "fields": {
+    "id": 18,
+    "jobId": 656966,
+    "rfqFile": null,
+    "jacketNumber": "501018",
+    "officeName": "Government Publishing and Print Procurement",
+    "quoteDueDate": "2026-12-07T11:00:00",
+    "datePosted": "2026-12-03T15:26:25",
+    "productType": "Other",
+    "title": "CREW NECK ",
+    "totalQuantity": "1600",
+    "shipDeliveryDate": "2027-01-15T00:00:00",
+    "enterQuote": "501018",
+    "fRevised": "",
+    "isJacketStrapped": "false"
+   },
+   "open": true,
+   "last_seen": "12/03/2026",
+   "pdf_hash": "138925d9ab5afd8a",
+   "pdf_lines": null
+  },
+  "501064": {
+   "first_seen": "12/03/2026",
+   "fields": {
+    "id": 20,
+    "jobId": 657019,
+    "rfqFile": null,
+    "jacketNumber": "501064",
+    "officeName": "Government Publishing and Print Procurement",
+    "quoteDueDate": "2026-12-07T13:30:00",
+    "datePosted": "2026-12-03T14:38:52",
+    "productType": "Promotional Items",
+    "title": "Fleece Pullover Hooded Sweatshirt ",
+    "totalQuantity": "1",
+    "shipDeliveryDate": "2027-02-16T00:00:00",
+    "enterQuote": "501064",
+    "fRevised": "",
+    "isJacketStrapped": "false"
+   },
+   "open": true,
+   "last_seen": "12/03/2026",
+   "pdf_hash": "0b9dee05b13ae21f",
+   "pdf_lines": null
+  },
+  "441181": {
+   "first_seen": "12/03/2026",
+   "fields": {
+    "id": 22,
+    "jobId": 649352,
+    "rfqFile": null,
+    "jacketNumber": "441181",
+    "officeName": "Government Publishing and Print Procurement",
+    "quoteDueDate": "2026-12-08T09:00:00",
+    "datePosted": "2026-12-03T15:06:58",
+    "productType": "Other",
+    "title": "ILARNG Clear Backpacks ",
+    "totalQuantity": "1",
+    "shipDeliveryDate": "2027-02-12T00:00:00",
+    "enterQuote": "441181",
+    "fRevised": " R-1",
+    "isJacketStrapped": "false"
+   },
+   "open": true,
+   "last_seen": "12/03/2026",
+   "pdf_hash": "589091e4fcd935b1",
+   "pdf_lines": null
+  },
+  "472198": {
+   "first_seen": "12/03/2026",
+   "fields": {
+    "id": 24,
+    "jobId": 656744,
+    "rfqFile": null,
+    "jacketNumber": "472198",
+    "officeName": "Government Publishing and Print Procurement",
+    "quoteDueDate": "2026-12-08T12:00:00",
+    "datePosted": "2026-12-03T15:14:34",
+    "productType": "Other",
+    "title": "Inflatable Games ",
+    "totalQuantity": "67",
+    "shipDeliveryDate": "2027-02-26T00:00:00",
+    "enterQuote": "472198",
+    "fRevised": "",
+    "isJacketStrapped": "false"
+   },
+   "open": true,
+   "last_seen": "12/03/2026",
+   "pdf_hash": "de25cd4c8cd75e09",
    "pdf_lines": null
   }
  },
