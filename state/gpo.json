@@ -3766,30 +3766,30 @@
   "500721": {
    "first_seen": "11/20/2026",
    "fields": {
-    "id": 13,
+    "id": 16,
     "jobId": 655626,
     "rfqFile": null,
     "jacketNumber": "500721",
     "officeName": "Government Publishing and Print Procurement",
-    "quoteDueDate": "2026-11-23T12:00:00",
-    "datePosted": "2026-11-20T15:13:36",
+    "quoteDueDate": "2026-12-07T12:00:00",
+    "datePosted": "2026-12-04T15:08:39",
     "productType": "Books",
     "title": "PTSD Item #PTSD5 \"Understanding PTSD Booklet\" ",
     "totalQuantity": "30002",
     "shipDeliveryDate": "2026-12-18T00:00:00",
     "enterQuote": "500721",
-    "fRevised": "",
+    "fRevised": " R-1",
     "isJacketStrapped": "false"
    },
-   "open": false,
-   "last_seen": "11/23/2026",
-   "pdf_hash": "842dbe92b9b6f7e1",
+   "open": true,
+   "last_seen": "12/04/2026",
+   "pdf_hash": "28d571c1625ea058",
    "pdf_lines": null
   },
   "472208": {
    "first_seen": "11/20/2026",
    "fields": {
-    "id": 20,
+    "id": 21,
     "jobId": 656760,
     "rfqFile": null,
     "jacketNumber": "472208",
@@ -4502,7 +4502,7 @@
   "500886": {
    "first_seen": "11/25/2026",
    "fields": {
-    "id": 1,
+    "id": 0,
     "jobId": 656815,
     "rfqFile": null,
     "jacketNumber": "500886",
@@ -5721,7 +5721,7 @@
   "501054": {
    "first_seen": "12/03/2026",
    "fields": {
-    "id": 18,
+    "id": 19,
     "jobId": 657007,
     "rfqFile": null,
     "jacketNumber": "501054",
@@ -5744,7 +5744,7 @@
   "501009": {
    "first_seen": "12/03/2026",
    "fields": {
-    "id": 22,
+    "id": 23,
     "jobId": 656957,
     "rfqFile": null,
     "jacketNumber": "501009",
@@ -5882,7 +5882,7 @@
   "501064": {
    "first_seen": "12/03/2026",
    "fields": {
-    "id": 19,
+    "id": 20,
     "jobId": 657019,
     "rfqFile": null,
     "jacketNumber": "501064",
@@ -5905,7 +5905,7 @@
   "441181": {
    "first_seen": "12/03/2026",
    "fields": {
-    "id": 21,
+    "id": 22,
     "jobId": 649352,
     "rfqFile": null,
     "jacketNumber": "441181",
@@ -5928,7 +5928,7 @@
   "472198": {
    "first_seen": "12/03/2026",
    "fields": {
-    "id": 30,
+    "id": 31,
     "jobId": 656744,
     "rfqFile": null,
     "jacketNumber": "472198",
@@ -5966,7 +5966,7 @@
     "fRevised": "",
     "isJacketStrapped": "false"
    },
-   "open": true,
+   "open": false,
    "last_seen": "12/04/2026",
    "pdf_hash": "8ff039d24742fbcb",
    "pdf_lines": null
@@ -6089,7 +6089,7 @@
   "500871": {
    "first_seen": "12/04/2026",
    "fields": {
-    "id": 16,
+    "id": 17,
     "jobId": 656798,
     "rfqFile": null,
     "jacketNumber": "500871",
@@ -6112,7 +6112,7 @@
   "500939": {
    "first_seen": "12/04/2026",
    "fields": {
-    "id": 17,
+    "id": 18,
     "jobId": 656881,
     "rfqFile": null,
     "jacketNumber": "500939",
@@ -6135,7 +6135,7 @@
   "501062": {
    "first_seen": "12/04/2026",
    "fields": {
-    "id": 23,
+    "id": 24,
     "jobId": 657015,
     "rfqFile": null,
     "jacketNumber": "501062",
@@ -6158,7 +6158,7 @@
   "500888": {
    "first_seen": "12/04/2026",
    "fields": {
-    "id": 24,
+    "id": 25,
     "jobId": 656818,
     "rfqFile": null,
     "jacketNumber": "500888",
@@ -6181,7 +6181,7 @@
   "500955": {
    "first_seen": "12/04/2026",
    "fields": {
-    "id": 25,
+    "id": 26,
     "jobId": 656951,
     "rfqFile": null,
     "jacketNumber": "500955",
@@ -6204,7 +6204,7 @@
   "472194": {
    "first_seen": "12/04/2026",
    "fields": {
-    "id": 26,
+    "id": 27,
     "jobId": 656726,
     "rfqFile": null,
     "jacketNumber": "472194",
@@ -6227,7 +6227,7 @@
   "472195": {
    "first_seen": "12/04/2026",
    "fields": {
-    "id": 27,
+    "id": 28,
     "jobId": 656741,
     "rfqFile": null,
     "jacketNumber": "472195",
@@ -6250,7 +6250,7 @@
   "472196": {
    "first_seen": "12/04/2026",
    "fields": {
-    "id": 28,
+    "id": 29,
     "jobId": 656742,
     "rfqFile": null,
     "jacketNumber": "472196",
@@ -6273,7 +6273,7 @@
   "472197": {
    "first_seen": "12/04/2026",
    "fields": {
-    "id": 29,
+    "id": 30,
     "jobId": 656743,
     "rfqFile": null,
     "jacketNumber": "472197",
@@ -6291,6 +6291,29 @@
    "open": true,
    "last_seen": "12/04/2026",
    "pdf_hash": "acc056340fc84bfc",
+   "pdf_lines": null
+  },
+  "500928": {
+   "first_seen": "12/04/2026",
+   "fields": {
+    "id": 1,
+    "jobId": 656869,
+    "rfqFile": null,
+    "jacketNumber": "500928",
+    "officeName": "Government Publishing and Print Procurement",
+    "quoteDueDate": "2026-12-07T10:00:00",
+    "datePosted": "2026-12-04T15:08:34",
+    "productType": "Pamphlets",
+    "title": "WTC Health Program Member Handbooks (9 sites, 4 languages) ",
+    "totalQuantity": "6998",
+    "shipDeliveryDate": "2026-12-31T00:00:00",
+    "enterQuote": "500928",
+    "fRevised": "",
+    "isJacketStrapped": "false"
+   },
+   "open": true,
+   "last_seen": "12/04/2026",
+   "pdf_hash": "e716e8f999aee36f",
    "pdf_lines": null
   }
  },
