@@ -1,6 +1,6 @@
 # Mis bids de GPO — estado
 
-Actualizado por el bot: 12/05/2026 08:45 PM ET. Para añadir o quitar bids, edita `mis_bids.txt`.
+Actualizado por el bot: 12/06/2026 02:21 PM ET. Para añadir o quitar bids, edita `mis_bids.txt`.
 
 | Jacket | Título | Revisión | Cotizar antes de (ET) | Estado | Último cambio | Nota |
 |---|---|---|---|---|---|---|
