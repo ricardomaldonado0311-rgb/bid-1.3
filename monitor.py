@@ -47,8 +47,8 @@ KEEP_CLOSED_DAYS = 90   # los bids cerrados que no son tuyos se borran del estad
 # Horario de revisión (hora del Este): cada hora de 7 a. m. a 7 p. m.,
 # que es cuando GPO publica (ver CONTEXTO.md).
 RUN_HOURS_ET = range(7, 20)
-# Fines de semana incluidos a prueba hasta el 07-dic-2026 (ver CONTEXTO.md).
-RUN_DAYS_ET = {0, 1, 2, 3, 4, 5, 6}
+# Lunes a viernes: en el mes de prueba (07-nov a 07-dic-2026) no hubo bids en fin de semana.
+RUN_DAYS_ET = {0, 1, 2, 3, 4}
 
 # Nombres en español de los campos de GPO que se comparan.
 FIELD_LABELS = {

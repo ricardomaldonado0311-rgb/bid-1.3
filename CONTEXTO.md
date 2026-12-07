@@ -30,6 +30,12 @@ Bot en Python que corre en GitHub Actions (repositorio privado `bid-1.3`). Desde
 - Fines de semana (06-nov-2026): JC pidió revisar también sábado y domingo durante un mes. El 07-dic-2026
   se revisa `datePosted`: si ningún bid se publicó en fin de semana, se vuelve a lunes a viernes
   (cron `17 11-23 * * 1-5` y `RUN_DAYS_ET = {0, 1, 2, 3, 4}`).
+- Resultado (07-dic-2026): 246 bids publicados del 07-nov al 07-dic, 0 en sábado o domingo
+  (lun 45, mar 51, mié 37, jue 58, vie 55). Se volvió a lunes a viernes.
+  Horas (ET): casi todo entre 7 a. m. y 5 p. m.; 12 bids fuera de horario (2 antes de las 7 a. m., 10 entre 5 y 9:30 p. m.).
+  Ojo: 500973 y 500974 se publicaron el viernes 04-dic a las 8:46 y 9:28 p. m. ET y cerraban el lunes a las 11 a. m.;
+  la revisión del sábado los atrapó. En invierno el cron 11-23 UTC termina a las 6 p. m. ET.
+  Propuesto a JC: extender la última revisión de lunes a viernes hasta ~10 p. m. ET.
 
 ## Uni and Others (11-nov-2026)
 - `uni.py` + `.github/workflows/uni.yml`. Reusa helpers de `monitor.py` (correo, palabras clave, http).
