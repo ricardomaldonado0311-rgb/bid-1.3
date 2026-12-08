@@ -5652,7 +5652,7 @@
   "501034": {
    "first_seen": "12/03/2026",
    "fields": {
-    "id": 17,
+    "id": 0,
     "jobId": 656984,
     "rfqFile": null,
     "jacketNumber": "501034",
@@ -5759,7 +5759,7 @@
     "fRevised": "",
     "isJacketStrapped": "false"
    },
-   "open": true,
+   "open": false,
    "last_seen": "12/08/2026",
    "pdf_hash": "54dcf599c2a5947d",
    "pdf_lines": null
@@ -5920,7 +5920,7 @@
     "fRevised": " R-2",
     "isJacketStrapped": "false"
    },
-   "open": true,
+   "open": false,
    "last_seen": "12/08/2026",
    "pdf_hash": "46664868814549b6",
    "pdf_lines": null
@@ -5943,7 +5943,7 @@
     "fRevised": "",
     "isJacketStrapped": "false"
    },
-   "open": true,
+   "open": false,
    "last_seen": "12/08/2026",
    "pdf_hash": "de25cd4c8cd75e09",
    "pdf_lines": null
@@ -6104,7 +6104,7 @@
     "fRevised": " R-1",
     "isJacketStrapped": "true"
    },
-   "open": true,
+   "open": false,
    "last_seen": "12/08/2026",
    "pdf_hash": "dde4fb7890d037d9",
    "pdf_lines": null
@@ -6150,7 +6150,7 @@
     "fRevised": "",
     "isJacketStrapped": "false"
    },
-   "open": true,
+   "open": false,
    "last_seen": "12/08/2026",
    "pdf_hash": "af86dc650b28800d",
    "pdf_lines": null
@@ -6173,7 +6173,7 @@
     "fRevised": "",
     "isJacketStrapped": "false"
    },
-   "open": true,
+   "open": false,
    "last_seen": "12/08/2026",
    "pdf_hash": "7823d6a6bc05741b",
    "pdf_lines": null
@@ -6196,7 +6196,7 @@
     "fRevised": "",
     "isJacketStrapped": "false"
    },
-   "open": true,
+   "open": false,
    "last_seen": "12/08/2026",
    "pdf_hash": "5e251091cd799f38",
    "pdf_lines": null
@@ -6219,7 +6219,7 @@
     "fRevised": "",
     "isJacketStrapped": "false"
    },
-   "open": true,
+   "open": false,
    "last_seen": "12/08/2026",
    "pdf_hash": "a05e5c096bb1a275",
    "pdf_lines": null
@@ -6242,7 +6242,7 @@
     "fRevised": "",
     "isJacketStrapped": "false"
    },
-   "open": true,
+   "open": false,
    "last_seen": "12/08/2026",
    "pdf_hash": "b0beca6ad8c13644",
    "pdf_lines": null
@@ -6265,7 +6265,7 @@
     "fRevised": "",
     "isJacketStrapped": "false"
    },
-   "open": true,
+   "open": false,
    "last_seen": "12/08/2026",
    "pdf_hash": "3e2ab6ef46e8f487",
    "pdf_lines": null
@@ -6288,7 +6288,7 @@
     "fRevised": "",
     "isJacketStrapped": "false"
    },
-   "open": true,
+   "open": false,
    "last_seen": "12/08/2026",
    "pdf_hash": "acc056340fc84bfc",
    "pdf_lines": null
@@ -6380,7 +6380,7 @@
     "fRevised": "",
     "isJacketStrapped": "false"
    },
-   "open": true,
+   "open": false,
    "last_seen": "12/08/2026",
    "pdf_hash": "a2c15e187b4a9f9b",
    "pdf_lines": null
@@ -6403,7 +6403,7 @@
     "fRevised": "",
     "isJacketStrapped": "false"
    },
-   "open": true,
+   "open": false,
    "last_seen": "12/08/2026",
    "pdf_hash": "d01c428ad81f39d1",
    "pdf_lines": null
@@ -6426,7 +6426,7 @@
     "fRevised": "",
     "isJacketStrapped": "false"
    },
-   "open": true,
+   "open": false,
    "last_seen": "12/08/2026",
    "pdf_hash": "da05fa36c431247f",
    "pdf_lines": null
@@ -6449,7 +6449,7 @@
     "fRevised": "",
     "isJacketStrapped": "false"
    },
-   "open": true,
+   "open": false,
    "last_seen": "12/08/2026",
    "pdf_hash": "2db3858714bf9d77",
    "pdf_lines": null
@@ -6472,7 +6472,7 @@
     "fRevised": "",
     "isJacketStrapped": "false"
    },
-   "open": true,
+   "open": false,
    "last_seen": "12/08/2026",
    "pdf_hash": "ff8314959c0bdc77",
    "pdf_lines": null
@@ -6495,7 +6495,7 @@
     "fRevised": "",
     "isJacketStrapped": "false"
    },
-   "open": true,
+   "open": false,
    "last_seen": "12/08/2026",
    "pdf_hash": "6f9252289159353b",
    "pdf_lines": null
@@ -6503,7 +6503,7 @@
   "501125": {
    "first_seen": "12/07/2026",
    "fields": {
-    "id": 18,
+    "id": 2,
     "jobId": 657085,
     "rfqFile": null,
     "jacketNumber": "501125",
@@ -6526,7 +6526,7 @@
   "501067": {
    "first_seen": "12/07/2026",
    "fields": {
-    "id": 19,
+    "id": 6,
     "jobId": 657021,
     "rfqFile": null,
     "jacketNumber": "501067",
@@ -6549,24 +6549,300 @@
   "501087": {
    "first_seen": "12/07/2026",
    "fields": {
-    "id": 20,
+    "id": 7,
     "jobId": 657045,
     "rfqFile": null,
     "jacketNumber": "501087",
     "officeName": "Government Publishing and Print Procurement",
     "quoteDueDate": "2026-12-09T11:00:00",
-    "datePosted": "2026-12-07T14:04:49",
+    "datePosted": "2026-12-08T14:29:53",
     "productType": "Pamphlets",
     "title": "DeCA 2027 Planning Calendar / DSO 978345",
     "totalQuantity": "5000",
     "shipDeliveryDate": "2027-01-15T00:00:00",
     "enterQuote": "501087",
+    "fRevised": " R-1",
+    "isJacketStrapped": "false"
+   },
+   "open": true,
+   "last_seen": "12/08/2026",
+   "pdf_hash": "3be792ed2fd350e6",
+   "pdf_lines": null
+  },
+  "501047": {
+   "first_seen": "12/08/2026",
+   "fields": {
+    "id": 1,
+    "jobId": 656998,
+    "rfqFile": null,
+    "jacketNumber": "501047",
+    "officeName": "Government Publishing and Print Procurement",
+    "quoteDueDate": "2026-12-09T10:00:00",
+    "datePosted": "2026-12-08T14:11:25",
+    "productType": "Pamphlets",
+    "title": "2027-NHANES English and Spanish Food Model Booklets",
+    "totalQuantity": "3000",
+    "shipDeliveryDate": "2026-12-30T00:00:00",
+    "enterQuote": "501047",
     "fRevised": "",
     "isJacketStrapped": "false"
    },
    "open": true,
    "last_seen": "12/08/2026",
-   "pdf_hash": "78e224dfc9a83398",
+   "pdf_hash": "37a226a7a0c693d4",
+   "pdf_lines": null
+  },
+  "501134": {
+   "first_seen": "12/08/2026",
+   "fields": {
+    "id": 3,
+    "jobId": 657093,
+    "rfqFile": null,
+    "jacketNumber": "501134",
+    "officeName": "Government Publishing and Print Procurement",
+    "quoteDueDate": "2026-12-09T10:00:00",
+    "datePosted": "2026-12-08T07:48:16",
+    "productType": "Plastics",
+    "title": "15337-15343 - Gallant - Woodall - PVC Laminated Badge ",
+    "totalQuantity": "150",
+    "shipDeliveryDate": "2027-01-01T00:00:00",
+    "enterQuote": "501134",
+    "fRevised": "",
+    "isJacketStrapped": "false"
+   },
+   "open": true,
+   "last_seen": "12/08/2026",
+   "pdf_hash": "4a973a1eb0b15b3d",
+   "pdf_lines": null
+  },
+  "501048": {
+   "first_seen": "12/08/2026",
+   "fields": {
+    "id": 4,
+    "jobId": 657049,
+    "rfqFile": null,
+    "jacketNumber": "501048",
+    "officeName": "Government Publishing and Print Procurement",
+    "quoteDueDate": "2026-12-09T11:00:00",
+    "datePosted": "2026-12-08T17:13:33",
+    "productType": "Books",
+    "title": "Junior Ranger Booklet Forsythe ",
+    "totalQuantity": "3",
+    "shipDeliveryDate": "2027-01-15T00:00:00",
+    "enterQuote": "501048",
+    "fRevised": "",
+    "isJacketStrapped": "false"
+   },
+   "open": true,
+   "last_seen": "12/08/2026",
+   "pdf_hash": "2d9a02c724848cca",
+   "pdf_lines": null
+  },
+  "501053": {
+   "first_seen": "12/08/2026",
+   "fields": {
+    "id": 5,
+    "jobId": 657006,
+    "rfqFile": null,
+    "jacketNumber": "501053",
+    "officeName": "Government Publishing and Print Procurement",
+    "quoteDueDate": "2026-12-09T11:00:00",
+    "datePosted": "2026-12-08T14:45:15",
+    "productType": "Signs",
+    "title": "Corps Flag Interpretation Sign ",
+    "totalQuantity": "1",
+    "shipDeliveryDate": "2026-12-23T00:00:00",
+    "enterQuote": "501053",
+    "fRevised": " R-1",
+    "isJacketStrapped": "false"
+   },
+   "open": true,
+   "last_seen": "12/08/2026",
+   "pdf_hash": "0a6553790ce7d83d",
+   "pdf_lines": null
+  },
+  "501150": {
+   "first_seen": "12/08/2026",
+   "fields": {
+    "id": 8,
+    "jobId": 657112,
+    "rfqFile": null,
+    "jacketNumber": "501150",
+    "officeName": "Government Publishing and Print Procurement",
+    "quoteDueDate": "2026-12-09T11:00:00",
+    "datePosted": "2026-12-08T09:52:44",
+    "productType": "Pamphlets",
+    "title": "FY27-559, 7-00035 ERO LOCAL DETAINEE HANDBOOKS SPANISH- EL PASO ",
+    "totalQuantity": "1000",
+    "shipDeliveryDate": "2026-12-20T00:00:00",
+    "enterQuote": "501150",
+    "fRevised": "",
+    "isJacketStrapped": "false"
+   },
+   "open": true,
+   "last_seen": "12/08/2026",
+   "pdf_hash": "006d79b62548be5e",
+   "pdf_lines": null
+  },
+  "501121": {
+   "first_seen": "12/08/2026",
+   "fields": {
+    "id": 9,
+    "jobId": 657081,
+    "rfqFile": null,
+    "jacketNumber": "501121",
+    "officeName": "Government Publishing and Print Procurement",
+    "quoteDueDate": "2026-12-09T12:00:00",
+    "datePosted": "2026-12-08T13:59:00",
+    "productType": "Forms",
+    "title": "Firewood Guides R3 NM GNF 2027",
+    "totalQuantity": "3003",
+    "shipDeliveryDate": "2027-01-08T00:00:00",
+    "enterQuote": "501121",
+    "fRevised": "",
+    "isJacketStrapped": "false"
+   },
+   "open": true,
+   "last_seen": "12/08/2026",
+   "pdf_hash": "62c196491bfa7029",
+   "pdf_lines": null
+  },
+  "500739": {
+   "first_seen": "12/08/2026",
+   "fields": {
+    "id": 10,
+    "jobId": 655642,
+    "rfqFile": null,
+    "jacketNumber": "500739",
+    "officeName": "Government Publishing and Print Procurement",
+    "quoteDueDate": "2026-12-10T10:00:00",
+    "datePosted": "2026-12-08T16:05:11",
+    "productType": "Other",
+    "title": "NASA Insignia Temporary Tattoos",
+    "totalQuantity": "30000",
+    "shipDeliveryDate": "2027-01-21T00:00:00",
+    "enterQuote": "500739",
+    "fRevised": "",
+    "isJacketStrapped": "true"
+   },
+   "open": true,
+   "last_seen": "12/08/2026",
+   "pdf_hash": "4105e622329590c5",
+   "pdf_lines": null
+  },
+  "501111": {
+   "first_seen": "12/08/2026",
+   "fields": {
+    "id": 11,
+    "jobId": 657068,
+    "rfqFile": null,
+    "jacketNumber": "501111",
+    "officeName": "Government Publishing and Print Procurement",
+    "quoteDueDate": "2026-12-10T10:00:00",
+    "datePosted": "2026-12-08T13:18:09",
+    "productType": "Envelopes",
+    "title": "VA omaha Gold craft ",
+    "totalQuantity": "7500",
+    "shipDeliveryDate": "2027-01-08T00:00:00",
+    "enterQuote": "501111",
+    "fRevised": "",
+    "isJacketStrapped": "false"
+   },
+   "open": true,
+   "last_seen": "12/08/2026",
+   "pdf_hash": "fed1770b37dc465e",
+   "pdf_lines": null
+  },
+  "500863": {
+   "first_seen": "12/08/2026",
+   "fields": {
+    "id": 12,
+    "jobId": 656793,
+    "rfqFile": null,
+    "jacketNumber": "500863",
+    "officeName": "Government Publishing and Print Procurement",
+    "quoteDueDate": "2026-12-10T11:00:00",
+    "datePosted": "2026-12-08T15:07:07",
+    "productType": "Forms",
+    "title": "Collier letterhead 8.5x 11 ",
+    "totalQuantity": "500",
+    "shipDeliveryDate": "2026-12-22T00:00:00",
+    "enterQuote": "500863",
+    "fRevised": "",
+    "isJacketStrapped": "false"
+   },
+   "open": true,
+   "last_seen": "12/08/2026",
+   "pdf_hash": "7e6849a3585b3e56",
+   "pdf_lines": null
+  },
+  "500930": {
+   "first_seen": "12/08/2026",
+   "fields": {
+    "id": 13,
+    "jobId": 656872,
+    "rfqFile": null,
+    "jacketNumber": "500930",
+    "officeName": "Government Publishing and Print Procurement",
+    "quoteDueDate": "2026-12-10T11:00:00",
+    "datePosted": "2026-12-08T14:47:44",
+    "productType": "Envelopes",
+    "title": "ED-1728(FE) - Education Surveys Full-Size Envelope ",
+    "totalQuantity": "65000",
+    "shipDeliveryDate": "2027-03-31T00:00:00",
+    "enterQuote": "500930",
+    "fRevised": "",
+    "isJacketStrapped": "true"
+   },
+   "open": true,
+   "last_seen": "12/08/2026",
+   "pdf_hash": "29e26b581d87a0c5",
+   "pdf_lines": null
+  },
+  "501086": {
+   "first_seen": "12/08/2026",
+   "fields": {
+    "id": 14,
+    "jobId": 657040,
+    "rfqFile": null,
+    "jacketNumber": "501086",
+    "officeName": "Government Publishing and Print Procurement",
+    "quoteDueDate": "2026-12-10T11:00:00",
+    "datePosted": "2026-12-08T16:31:00",
+    "productType": "Other",
+    "title": "Science bowl Light Weight Cotton Fleece Hoodie",
+    "totalQuantity": "601",
+    "shipDeliveryDate": "2027-01-22T00:00:00",
+    "enterQuote": "501086",
+    "fRevised": "",
+    "isJacketStrapped": "false"
+   },
+   "open": true,
+   "last_seen": "12/08/2026",
+   "pdf_hash": "82f0bfd285d75b82",
+   "pdf_lines": null
+  },
+  "501124": {
+   "first_seen": "12/08/2026",
+   "fields": {
+    "id": 15,
+    "jobId": 657084,
+    "rfqFile": null,
+    "jacketNumber": "501124",
+    "officeName": "Government Publishing and Print Procurement",
+    "quoteDueDate": "2026-12-10T13:00:00",
+    "datePosted": "2026-12-08T11:32:49",
+    "productType": "Promotional Items",
+    "title": "CAC Readers with NCARNG Logo ",
+    "totalQuantity": "120",
+    "shipDeliveryDate": "2027-02-18T00:00:00",
+    "enterQuote": "501124",
+    "fRevised": "",
+    "isJacketStrapped": "false"
+   },
+   "open": true,
+   "last_seen": "12/08/2026",
+   "pdf_hash": "50a2229c4a00bfdf",
    "pdf_lines": null
   }
  },
