@@ -3781,7 +3781,7 @@
     "fRevised": " R-1",
     "isJacketStrapped": "false"
    },
-   "open": true,
+   "open": false,
    "last_seen": "12/06/2026",
    "pdf_hash": "28d571c1625ea058",
    "pdf_lines": null
@@ -3804,7 +3804,7 @@
     "fRevised": " R-1",
     "isJacketStrapped": "false"
    },
-   "open": true,
+   "open": false,
    "last_seen": "12/06/2026",
    "pdf_hash": "9f8ce70e6d7ac312",
    "pdf_lines": null
@@ -4517,7 +4517,7 @@
     "fRevised": " R-2",
     "isJacketStrapped": "false"
    },
-   "open": true,
+   "open": false,
    "last_seen": "12/06/2026",
    "pdf_hash": "8581e88665d1da27",
    "pdf_lines": null
@@ -5437,7 +5437,7 @@
     "fRevised": " R-1",
     "isJacketStrapped": "false"
    },
-   "open": true,
+   "open": false,
    "last_seen": "12/06/2026",
    "pdf_hash": "0ed4de2f79d6e9df",
    "pdf_lines": null
@@ -5598,7 +5598,7 @@
     "fRevised": "",
     "isJacketStrapped": "true"
    },
-   "open": true,
+   "open": false,
    "last_seen": "12/06/2026",
    "pdf_hash": "ce6167475b1cc3de",
    "pdf_lines": null
@@ -5644,7 +5644,7 @@
     "fRevised": "",
     "isJacketStrapped": "false"
    },
-   "open": true,
+   "open": false,
    "last_seen": "12/06/2026",
    "pdf_hash": "6c7e9a0d7f378ff7",
    "pdf_lines": null
@@ -5652,24 +5652,24 @@
   "501034": {
    "first_seen": "12/03/2026",
    "fields": {
-    "id": 6,
+    "id": 17,
     "jobId": 656984,
     "rfqFile": null,
     "jacketNumber": "501034",
     "officeName": "Government Publishing and Print Procurement",
-    "quoteDueDate": "2026-12-07T10:00:00",
-    "datePosted": "2026-12-03T09:51:16",
+    "quoteDueDate": "2026-12-09T10:00:00",
+    "datePosted": "2026-12-07T12:59:37",
     "productType": "Other",
     "title": "PERSONALIZED INDUSTRIAL DUCT TAPE ",
     "totalQuantity": "100",
-    "shipDeliveryDate": "2027-01-15T00:00:00",
+    "shipDeliveryDate": "2027-02-15T00:00:00",
     "enterQuote": "501034",
-    "fRevised": "",
+    "fRevised": " R-1",
     "isJacketStrapped": "false"
    },
    "open": true,
-   "last_seen": "12/06/2026",
-   "pdf_hash": "f6329e7ba3efba5f",
+   "last_seen": "12/07/2026",
+   "pdf_hash": "9838de29a71c9286",
    "pdf_lines": null
   },
   "501044": {
@@ -5690,7 +5690,7 @@
     "fRevised": "",
     "isJacketStrapped": "false"
    },
-   "open": true,
+   "open": false,
    "last_seen": "12/06/2026",
    "pdf_hash": "8bddd6f00200ea67",
    "pdf_lines": null
@@ -5713,7 +5713,7 @@
     "fRevised": "",
     "isJacketStrapped": "false"
    },
-   "open": true,
+   "open": false,
    "last_seen": "12/06/2026",
    "pdf_hash": "a62d6172e6512c83",
    "pdf_lines": null
@@ -5736,7 +5736,7 @@
     "fRevised": "",
     "isJacketStrapped": "false"
    },
-   "open": true,
+   "open": false,
    "last_seen": "12/06/2026",
    "pdf_hash": "40331bb1f5f9d1df",
    "pdf_lines": null
@@ -5744,7 +5744,7 @@
   "501009": {
    "first_seen": "12/03/2026",
    "fields": {
-    "id": 25,
+    "id": 5,
     "jobId": 656957,
     "rfqFile": null,
     "jacketNumber": "501009",
@@ -5760,7 +5760,7 @@
     "isJacketStrapped": "false"
    },
    "open": true,
-   "last_seen": "12/06/2026",
+   "last_seen": "12/07/2026",
    "pdf_hash": "54dcf599c2a5947d",
    "pdf_lines": null
   },
@@ -5828,7 +5828,7 @@
     "fRevised": "",
     "isJacketStrapped": "false"
    },
-   "open": true,
+   "open": false,
    "last_seen": "12/06/2026",
    "pdf_hash": "0653333eff54f6ed",
    "pdf_lines": null
@@ -5851,7 +5851,7 @@
     "fRevised": "",
     "isJacketStrapped": "false"
    },
-   "open": true,
+   "open": false,
    "last_seen": "12/06/2026",
    "pdf_hash": "a825a6a807fb7f4c",
    "pdf_lines": null
@@ -5874,7 +5874,7 @@
     "fRevised": "",
     "isJacketStrapped": "false"
    },
-   "open": true,
+   "open": false,
    "last_seen": "12/06/2026",
    "pdf_hash": "138925d9ab5afd8a",
    "pdf_lines": null
@@ -5897,7 +5897,7 @@
     "fRevised": "",
     "isJacketStrapped": "false"
    },
-   "open": true,
+   "open": false,
    "last_seen": "12/06/2026",
    "pdf_hash": "0b9dee05b13ae21f",
    "pdf_lines": null
@@ -5905,7 +5905,7 @@
   "441181": {
    "first_seen": "12/03/2026",
    "fields": {
-    "id": 24,
+    "id": 0,
     "jobId": 649352,
     "rfqFile": null,
     "jacketNumber": "441181",
@@ -5921,14 +5921,14 @@
     "isJacketStrapped": "false"
    },
    "open": true,
-   "last_seen": "12/06/2026",
+   "last_seen": "12/07/2026",
    "pdf_hash": "46664868814549b6",
    "pdf_lines": null
   },
   "472198": {
    "first_seen": "12/03/2026",
    "fields": {
-    "id": 33,
+    "id": 14,
     "jobId": 656744,
     "rfqFile": null,
     "jacketNumber": "472198",
@@ -5944,7 +5944,7 @@
     "isJacketStrapped": "false"
    },
    "open": true,
-   "last_seen": "12/06/2026",
+   "last_seen": "12/07/2026",
    "pdf_hash": "de25cd4c8cd75e09",
    "pdf_lines": null
   },
@@ -5989,7 +5989,7 @@
     "fRevised": "",
     "isJacketStrapped": "false"
    },
-   "open": true,
+   "open": false,
    "last_seen": "12/06/2026",
    "pdf_hash": "8f0e57fb37602444",
    "pdf_lines": null
@@ -6012,7 +6012,7 @@
     "fRevised": "",
     "isJacketStrapped": "false"
    },
-   "open": true,
+   "open": false,
    "last_seen": "12/06/2026",
    "pdf_hash": "39cb4cd7eb8ea963",
    "pdf_lines": null
@@ -6035,7 +6035,7 @@
     "fRevised": "",
     "isJacketStrapped": "false"
    },
-   "open": true,
+   "open": false,
    "last_seen": "12/06/2026",
    "pdf_hash": "059b4b9507f89afa",
    "pdf_lines": null
@@ -6058,7 +6058,7 @@
     "fRevised": "",
     "isJacketStrapped": "false"
    },
-   "open": true,
+   "open": false,
    "last_seen": "12/06/2026",
    "pdf_hash": "3523ae343ae80ffc",
    "pdf_lines": null
@@ -6081,7 +6081,7 @@
     "fRevised": "",
     "isJacketStrapped": "false"
    },
-   "open": true,
+   "open": false,
    "last_seen": "12/06/2026",
    "pdf_hash": "f2be1d10cd52b80e",
    "pdf_lines": null
@@ -6089,24 +6089,24 @@
   "500871": {
    "first_seen": "12/04/2026",
    "fields": {
-    "id": 19,
+    "id": 15,
     "jobId": 656798,
     "rfqFile": null,
     "jacketNumber": "500871",
     "officeName": "Government Publishing and Print Procurement",
-    "quoteDueDate": "2026-12-07T12:00:00",
-    "datePosted": "2026-12-03T16:50:21",
+    "quoteDueDate": "2026-12-08T12:00:00",
+    "datePosted": "2026-12-07T13:44:18",
     "productType": "Forms",
     "title": "1 Hour Fire Wall Sticker ",
     "totalQuantity": "150",
     "shipDeliveryDate": "2026-12-29T00:00:00",
     "enterQuote": "500871",
-    "fRevised": "",
+    "fRevised": " R-1",
     "isJacketStrapped": "true"
    },
    "open": true,
-   "last_seen": "12/06/2026",
-   "pdf_hash": "761df230e3234d24",
+   "last_seen": "12/07/2026",
+   "pdf_hash": "dde4fb7890d037d9",
    "pdf_lines": null
   },
   "500939": {
@@ -6127,7 +6127,7 @@
     "fRevised": "",
     "isJacketStrapped": "false"
    },
-   "open": true,
+   "open": false,
    "last_seen": "12/06/2026",
    "pdf_hash": "f10f21fd45a8eaf3",
    "pdf_lines": null
@@ -6135,7 +6135,7 @@
   "501062": {
    "first_seen": "12/04/2026",
    "fields": {
-    "id": 26,
+    "id": 6,
     "jobId": 657015,
     "rfqFile": null,
     "jacketNumber": "501062",
@@ -6151,14 +6151,14 @@
     "isJacketStrapped": "false"
    },
    "open": true,
-   "last_seen": "12/06/2026",
+   "last_seen": "12/07/2026",
    "pdf_hash": "af86dc650b28800d",
    "pdf_lines": null
   },
   "500888": {
    "first_seen": "12/04/2026",
    "fields": {
-    "id": 27,
+    "id": 7,
     "jobId": 656818,
     "rfqFile": null,
     "jacketNumber": "500888",
@@ -6174,14 +6174,14 @@
     "isJacketStrapped": "false"
    },
    "open": true,
-   "last_seen": "12/06/2026",
+   "last_seen": "12/07/2026",
    "pdf_hash": "7823d6a6bc05741b",
    "pdf_lines": null
   },
   "500955": {
    "first_seen": "12/04/2026",
    "fields": {
-    "id": 28,
+    "id": 8,
     "jobId": 656951,
     "rfqFile": null,
     "jacketNumber": "500955",
@@ -6197,14 +6197,14 @@
     "isJacketStrapped": "false"
    },
    "open": true,
-   "last_seen": "12/06/2026",
+   "last_seen": "12/07/2026",
    "pdf_hash": "5e251091cd799f38",
    "pdf_lines": null
   },
   "472194": {
    "first_seen": "12/04/2026",
    "fields": {
-    "id": 29,
+    "id": 10,
     "jobId": 656726,
     "rfqFile": null,
     "jacketNumber": "472194",
@@ -6220,14 +6220,14 @@
     "isJacketStrapped": "false"
    },
    "open": true,
-   "last_seen": "12/06/2026",
+   "last_seen": "12/07/2026",
    "pdf_hash": "a05e5c096bb1a275",
    "pdf_lines": null
   },
   "472195": {
    "first_seen": "12/04/2026",
    "fields": {
-    "id": 30,
+    "id": 11,
     "jobId": 656741,
     "rfqFile": null,
     "jacketNumber": "472195",
@@ -6243,14 +6243,14 @@
     "isJacketStrapped": "false"
    },
    "open": true,
-   "last_seen": "12/06/2026",
+   "last_seen": "12/07/2026",
    "pdf_hash": "b0beca6ad8c13644",
    "pdf_lines": null
   },
   "472196": {
    "first_seen": "12/04/2026",
    "fields": {
-    "id": 31,
+    "id": 12,
     "jobId": 656742,
     "rfqFile": null,
     "jacketNumber": "472196",
@@ -6266,14 +6266,14 @@
     "isJacketStrapped": "false"
    },
    "open": true,
-   "last_seen": "12/06/2026",
+   "last_seen": "12/07/2026",
    "pdf_hash": "3e2ab6ef46e8f487",
    "pdf_lines": null
   },
   "472197": {
    "first_seen": "12/04/2026",
    "fields": {
-    "id": 32,
+    "id": 13,
     "jobId": 656743,
     "rfqFile": null,
     "jacketNumber": "472197",
@@ -6289,7 +6289,7 @@
     "isJacketStrapped": "false"
    },
    "open": true,
-   "last_seen": "12/06/2026",
+   "last_seen": "12/07/2026",
    "pdf_hash": "acc056340fc84bfc",
    "pdf_lines": null
   },
@@ -6311,7 +6311,7 @@
     "fRevised": "",
     "isJacketStrapped": "false"
    },
-   "open": true,
+   "open": false,
    "last_seen": "12/06/2026",
    "pdf_hash": "e716e8f999aee36f",
    "pdf_lines": null
@@ -6334,7 +6334,7 @@
     "fRevised": "",
     "isJacketStrapped": "false"
    },
-   "open": true,
+   "open": false,
    "last_seen": "12/06/2026",
    "pdf_hash": "199bd3d250573a33",
    "pdf_lines": null
@@ -6357,9 +6357,216 @@
     "fRevised": "",
     "isJacketStrapped": "false"
    },
-   "open": true,
+   "open": false,
    "last_seen": "12/06/2026",
    "pdf_hash": "b0fc87eb0f3662c1",
+   "pdf_lines": null
+  },
+  "500935": {
+   "first_seen": "12/07/2026",
+   "fields": {
+    "id": 1,
+    "jobId": 656877,
+    "rfqFile": null,
+    "jacketNumber": "500935",
+    "officeName": "Government Publishing and Print Procurement",
+    "quoteDueDate": "2026-12-08T10:00:00",
+    "datePosted": "2026-12-07T08:44:46",
+    "productType": "Forms",
+    "title": "FTC Item # 1079A \"Payday Loans and Cash Advances Explained\" ",
+    "totalQuantity": "3",
+    "shipDeliveryDate": "2026-12-28T00:00:00",
+    "enterQuote": "500935",
+    "fRevised": "",
+    "isJacketStrapped": "false"
+   },
+   "open": true,
+   "last_seen": "12/07/2026",
+   "pdf_hash": "a2c15e187b4a9f9b",
+   "pdf_lines": null
+  },
+  "500936": {
+   "first_seen": "12/07/2026",
+   "fields": {
+    "id": 2,
+    "jobId": 656878,
+    "rfqFile": null,
+    "jacketNumber": "500936",
+    "officeName": "Government Publishing and Print Procurement",
+    "quoteDueDate": "2026-12-08T10:00:00",
+    "datePosted": "2026-12-07T08:53:28",
+    "productType": "Forms",
+    "title": "FTC Item # 1081A Buying a Car ",
+    "totalQuantity": "3",
+    "shipDeliveryDate": "2026-12-28T00:00:00",
+    "enterQuote": "500936",
+    "fRevised": "",
+    "isJacketStrapped": "false"
+   },
+   "open": true,
+   "last_seen": "12/07/2026",
+   "pdf_hash": "d01c428ad81f39d1",
+   "pdf_lines": null
+  },
+  "500940": {
+   "first_seen": "12/07/2026",
+   "fields": {
+    "id": 3,
+    "jobId": 656882,
+    "rfqFile": null,
+    "jacketNumber": "500940",
+    "officeName": "Government Publishing and Print Procurement",
+    "quoteDueDate": "2026-12-08T10:00:00",
+    "datePosted": "2026-12-07T08:55:31",
+    "productType": "Forms",
+    "title": "FTC Item # 1061A \"Rental Scams Explained\" ",
+    "totalQuantity": "3",
+    "shipDeliveryDate": "2026-12-28T00:00:00",
+    "enterQuote": "500940",
+    "fRevised": "",
+    "isJacketStrapped": "false"
+   },
+   "open": true,
+   "last_seen": "12/07/2026",
+   "pdf_hash": "da05fa36c431247f",
+   "pdf_lines": null
+  },
+  "501008": {
+   "first_seen": "12/07/2026",
+   "fields": {
+    "id": 4,
+    "jobId": 656956,
+    "rfqFile": null,
+    "jacketNumber": "501008",
+    "officeName": "Government Publishing and Print Procurement",
+    "quoteDueDate": "2026-12-08T10:00:00",
+    "datePosted": "2026-12-07T16:06:24",
+    "productType": "Other",
+    "title": "Award Folders ",
+    "totalQuantity": "500",
+    "shipDeliveryDate": "2027-01-14T00:00:00",
+    "enterQuote": "501008",
+    "fRevised": "",
+    "isJacketStrapped": "false"
+   },
+   "open": true,
+   "last_seen": "12/07/2026",
+   "pdf_hash": "2db3858714bf9d77",
+   "pdf_lines": null
+  },
+  "501063": {
+   "first_seen": "12/07/2026",
+   "fields": {
+    "id": 9,
+    "jobId": 657016,
+    "rfqFile": null,
+    "jacketNumber": "501063",
+    "officeName": "Government Publishing and Print Procurement",
+    "quoteDueDate": "2026-12-08T11:00:00",
+    "datePosted": "2026-12-07T10:37:35",
+    "productType": "Pamphlets",
+    "title": "NWRS Mini-Pamphlet 2026 ",
+    "totalQuantity": "20002",
+    "shipDeliveryDate": "2027-01-29T00:00:00",
+    "enterQuote": "501063",
+    "fRevised": "",
+    "isJacketStrapped": "false"
+   },
+   "open": true,
+   "last_seen": "12/07/2026",
+   "pdf_hash": "ff8314959c0bdc77",
+   "pdf_lines": null
+  },
+  "501069": {
+   "first_seen": "12/07/2026",
+   "fields": {
+    "id": 16,
+    "jobId": 657023,
+    "rfqFile": null,
+    "jacketNumber": "501069",
+    "officeName": "Government Publishing and Print Procurement",
+    "quoteDueDate": "2026-12-08T12:00:00",
+    "datePosted": "2026-12-07T13:30:31",
+    "productType": "Other",
+    "title": "Fiery Furnace permits ",
+    "totalQuantity": "12000",
+    "shipDeliveryDate": "2027-01-08T00:00:00",
+    "enterQuote": "501069",
+    "fRevised": "",
+    "isJacketStrapped": "false"
+   },
+   "open": true,
+   "last_seen": "12/07/2026",
+   "pdf_hash": "6f9252289159353b",
+   "pdf_lines": null
+  },
+  "501125": {
+   "first_seen": "12/07/2026",
+   "fields": {
+    "id": 18,
+    "jobId": 657085,
+    "rfqFile": null,
+    "jacketNumber": "501125",
+    "officeName": "Government Publishing and Print Procurement",
+    "quoteDueDate": "2026-12-09T10:00:00",
+    "datePosted": "2026-12-07T15:21:38",
+    "productType": "Labels/Stickers",
+    "title": "Confidential Hard Drive Labels",
+    "totalQuantity": "1350",
+    "shipDeliveryDate": "2027-01-11T00:00:00",
+    "enterQuote": "501125",
+    "fRevised": "",
+    "isJacketStrapped": "false"
+   },
+   "open": true,
+   "last_seen": "12/07/2026",
+   "pdf_hash": "080f1e2a926cddea",
+   "pdf_lines": null
+  },
+  "501067": {
+   "first_seen": "12/07/2026",
+   "fields": {
+    "id": 19,
+    "jobId": 657021,
+    "rfqFile": null,
+    "jacketNumber": "501067",
+    "officeName": "Government Publishing and Print Procurement",
+    "quoteDueDate": "2026-12-09T11:00:00",
+    "datePosted": "2026-12-07T13:12:29",
+    "productType": "Kit Folders",
+    "title": "M-1154 - USCIS Blue Folder with two Pockets (Gold Seal) ",
+    "totalQuantity": "12000",
+    "shipDeliveryDate": "2027-01-18T00:00:00",
+    "enterQuote": "501067",
+    "fRevised": "",
+    "isJacketStrapped": "false"
+   },
+   "open": true,
+   "last_seen": "12/07/2026",
+   "pdf_hash": "0a9a373cd63030a2",
+   "pdf_lines": null
+  },
+  "501087": {
+   "first_seen": "12/07/2026",
+   "fields": {
+    "id": 20,
+    "jobId": 657045,
+    "rfqFile": null,
+    "jacketNumber": "501087",
+    "officeName": "Government Publishing and Print Procurement",
+    "quoteDueDate": "2026-12-09T11:00:00",
+    "datePosted": "2026-12-07T14:04:49",
+    "productType": "Pamphlets",
+    "title": "DeCA 2027 Planning Calendar / DSO 978345",
+    "totalQuantity": "5000",
+    "shipDeliveryDate": "2027-01-15T00:00:00",
+    "enterQuote": "501087",
+    "fRevised": "",
+    "isJacketStrapped": "false"
+   },
+   "open": true,
+   "last_seen": "12/07/2026",
+   "pdf_hash": "78e224dfc9a83398",
    "pdf_lines": null
   }
  },
