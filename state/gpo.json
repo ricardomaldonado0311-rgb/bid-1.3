@@ -5667,7 +5667,7 @@
     "fRevised": " R-1",
     "isJacketStrapped": "false"
    },
-   "open": true,
+   "open": false,
    "last_seen": "12/08/2026",
    "pdf_hash": "9838de29a71c9286",
    "pdf_lines": null
@@ -6518,7 +6518,7 @@
     "fRevised": "",
     "isJacketStrapped": "false"
    },
-   "open": true,
+   "open": false,
    "last_seen": "12/08/2026",
    "pdf_hash": "080f1e2a926cddea",
    "pdf_lines": null
@@ -6541,7 +6541,7 @@
     "fRevised": "",
     "isJacketStrapped": "false"
    },
-   "open": true,
+   "open": false,
    "last_seen": "12/08/2026",
    "pdf_hash": "0a9a373cd63030a2",
    "pdf_lines": null
@@ -6564,7 +6564,7 @@
     "fRevised": " R-1",
     "isJacketStrapped": "false"
    },
-   "open": true,
+   "open": false,
    "last_seen": "12/08/2026",
    "pdf_hash": "3be792ed2fd350e6",
    "pdf_lines": null
@@ -6587,7 +6587,7 @@
     "fRevised": "",
     "isJacketStrapped": "false"
    },
-   "open": true,
+   "open": false,
    "last_seen": "12/08/2026",
    "pdf_hash": "37a226a7a0c693d4",
    "pdf_lines": null
@@ -6610,7 +6610,7 @@
     "fRevised": "",
     "isJacketStrapped": "false"
    },
-   "open": true,
+   "open": false,
    "last_seen": "12/08/2026",
    "pdf_hash": "4a973a1eb0b15b3d",
    "pdf_lines": null
@@ -6633,7 +6633,7 @@
     "fRevised": "",
     "isJacketStrapped": "false"
    },
-   "open": true,
+   "open": false,
    "last_seen": "12/08/2026",
    "pdf_hash": "2d9a02c724848cca",
    "pdf_lines": null
@@ -6656,7 +6656,7 @@
     "fRevised": " R-1",
     "isJacketStrapped": "false"
    },
-   "open": true,
+   "open": false,
    "last_seen": "12/08/2026",
    "pdf_hash": "0a6553790ce7d83d",
    "pdf_lines": null
@@ -6679,7 +6679,7 @@
     "fRevised": "",
     "isJacketStrapped": "false"
    },
-   "open": true,
+   "open": false,
    "last_seen": "12/08/2026",
    "pdf_hash": "006d79b62548be5e",
    "pdf_lines": null
@@ -6702,7 +6702,7 @@
     "fRevised": "",
     "isJacketStrapped": "false"
    },
-   "open": true,
+   "open": false,
    "last_seen": "12/08/2026",
    "pdf_hash": "62c196491bfa7029",
    "pdf_lines": null
@@ -6710,7 +6710,7 @@
   "500739": {
    "first_seen": "12/08/2026",
    "fields": {
-    "id": 11,
+    "id": 0,
     "jobId": 655642,
     "rfqFile": null,
     "jacketNumber": "500739",
@@ -6726,14 +6726,14 @@
     "isJacketStrapped": "true"
    },
    "open": true,
-   "last_seen": "12/08/2026",
+   "last_seen": "12/09/2026",
    "pdf_hash": "4105e622329590c5",
    "pdf_lines": null
   },
   "501111": {
    "first_seen": "12/08/2026",
    "fields": {
-    "id": 12,
+    "id": 1,
     "jobId": 657068,
     "rfqFile": null,
     "jacketNumber": "501111",
@@ -6749,14 +6749,14 @@
     "isJacketStrapped": "false"
    },
    "open": true,
-   "last_seen": "12/08/2026",
+   "last_seen": "12/09/2026",
    "pdf_hash": "fed1770b37dc465e",
    "pdf_lines": null
   },
   "500863": {
    "first_seen": "12/08/2026",
    "fields": {
-    "id": 13,
+    "id": 2,
     "jobId": 656793,
     "rfqFile": null,
     "jacketNumber": "500863",
@@ -6772,14 +6772,14 @@
     "isJacketStrapped": "false"
    },
    "open": true,
-   "last_seen": "12/08/2026",
+   "last_seen": "12/09/2026",
    "pdf_hash": "7e6849a3585b3e56",
    "pdf_lines": null
   },
   "500930": {
    "first_seen": "12/08/2026",
    "fields": {
-    "id": 14,
+    "id": 3,
     "jobId": 656872,
     "rfqFile": null,
     "jacketNumber": "500930",
@@ -6795,14 +6795,14 @@
     "isJacketStrapped": "true"
    },
    "open": true,
-   "last_seen": "12/08/2026",
+   "last_seen": "12/09/2026",
    "pdf_hash": "29e26b581d87a0c5",
    "pdf_lines": null
   },
   "501086": {
    "first_seen": "12/08/2026",
    "fields": {
-    "id": 15,
+    "id": 4,
     "jobId": 657040,
     "rfqFile": null,
     "jacketNumber": "501086",
@@ -6818,14 +6818,14 @@
     "isJacketStrapped": "false"
    },
    "open": true,
-   "last_seen": "12/08/2026",
+   "last_seen": "12/09/2026",
    "pdf_hash": "82f0bfd285d75b82",
    "pdf_lines": null
   },
   "501124": {
    "first_seen": "12/08/2026",
    "fields": {
-    "id": 16,
+    "id": 5,
     "jobId": 657084,
     "rfqFile": null,
     "jacketNumber": "501124",
@@ -6841,7 +6841,7 @@
     "isJacketStrapped": "false"
    },
    "open": true,
-   "last_seen": "12/08/2026",
+   "last_seen": "12/09/2026",
    "pdf_hash": "50a2229c4a00bfdf",
    "pdf_lines": null
   },
@@ -6863,7 +6863,7 @@
     "fRevised": "",
     "isJacketStrapped": "false"
    },
-   "open": true,
+   "open": false,
    "last_seen": "12/08/2026",
    "pdf_hash": "ed40a39f0ba30da4",
    "pdf_lines": null
@@ -6871,7 +6871,7 @@
   "471739": {
    "first_seen": "12/08/2026",
    "fields": {
-    "id": 17,
+    "id": 6,
     "jobId": 648873,
     "rfqFile": null,
     "jacketNumber": "471739",
@@ -6887,14 +6887,14 @@
     "isJacketStrapped": "false"
    },
    "open": true,
-   "last_seen": "12/08/2026",
+   "last_seen": "12/09/2026",
    "pdf_hash": "35d7c576184140f4",
    "pdf_lines": null
   },
   "472183": {
    "first_seen": "12/08/2026",
    "fields": {
-    "id": 18,
+    "id": 7,
     "jobId": 653710,
     "rfqFile": null,
     "jacketNumber": "472183",
@@ -6910,7 +6910,7 @@
     "isJacketStrapped": "false"
    },
    "open": true,
-   "last_seen": "12/08/2026",
+   "last_seen": "12/09/2026",
    "pdf_hash": "314735538f537e61",
    "pdf_lines": null
   }
