@@ -3007,24 +3007,24 @@
   "500399": {
    "first_seen": "11/19/2026",
    "fields": {
-    "id": 0,
+    "id": 30,
     "jobId": 655272,
     "rfqFile": null,
     "jacketNumber": "500399",
     "officeName": "Government Publishing and Print Procurement",
-    "quoteDueDate": "2026-11-20T17:00:00",
-    "datePosted": "2026-11-03T07:04:34",
+    "quoteDueDate": "2026-12-16T11:00:00",
+    "datePosted": "2026-12-15T10:20:53",
     "productType": "Forms",
     "title": "VA Form 4780C - Blank Certificate Stock with Gold Foil Seal",
     "totalQuantity": "60000",
-    "shipDeliveryDate": "2026-12-21T00:00:00",
+    "shipDeliveryDate": "2027-01-13T00:00:00",
     "enterQuote": "500399",
-    "fRevised": " R-1",
+    "fRevised": " R-2",
     "isJacketStrapped": "false"
    },
-   "open": false,
-   "last_seen": "11/20/2026",
-   "pdf_hash": "8433a2b3219f87e2",
+   "open": true,
+   "last_seen": "12/15/2026",
+   "pdf_hash": "5e9ee16e76d04d36",
    "pdf_lines": null
   },
   "500605": {
@@ -6250,7 +6250,7 @@
   "472196": {
    "first_seen": "12/04/2026",
    "fields": {
-    "id": 43,
+    "id": 36,
     "jobId": 656742,
     "rfqFile": null,
     "jacketNumber": "472196",
@@ -6779,7 +6779,7 @@
   "500930": {
    "first_seen": "12/08/2026",
    "fields": {
-    "id": 40,
+    "id": 31,
     "jobId": 656872,
     "rfqFile": null,
     "jacketNumber": "500930",
@@ -6871,7 +6871,7 @@
   "471739": {
    "first_seen": "12/08/2026",
    "fields": {
-    "id": 46,
+    "id": 39,
     "jobId": 648873,
     "rfqFile": null,
     "jacketNumber": "471739",
@@ -7484,7 +7484,7 @@
     "fRevised": "",
     "isJacketStrapped": "false"
    },
-   "open": true,
+   "open": false,
    "last_seen": "12/15/2026",
    "pdf_hash": "c9a7e3096fca2a63",
    "pdf_lines": null
@@ -7507,7 +7507,7 @@
     "fRevised": "",
     "isJacketStrapped": "false"
    },
-   "open": true,
+   "open": false,
    "last_seen": "12/15/2026",
    "pdf_hash": "66a1207e4f8a0d17",
    "pdf_lines": null
@@ -7530,7 +7530,7 @@
     "fRevised": "",
     "isJacketStrapped": "false"
    },
-   "open": true,
+   "open": false,
    "last_seen": "12/15/2026",
    "pdf_hash": "15bb20126ed67b77",
    "pdf_lines": null
@@ -7538,7 +7538,7 @@
   "500680": {
    "first_seen": "12/11/2026",
    "fields": {
-    "id": 37,
+    "id": 26,
     "jobId": 655581,
     "rfqFile": null,
     "jacketNumber": "500680",
@@ -7576,7 +7576,7 @@
     "fRevised": " R-1",
     "isJacketStrapped": "false"
    },
-   "open": true,
+   "open": false,
    "last_seen": "12/15/2026",
    "pdf_hash": "c8af617057976b36",
    "pdf_lines": null
@@ -7630,7 +7630,7 @@
   "501138": {
    "first_seen": "12/12/2026",
    "fields": {
-    "id": 25,
+    "id": 14,
     "jobId": 657217,
     "rfqFile": null,
     "jacketNumber": "501138",
@@ -7737,7 +7737,7 @@
     "fRevised": "",
     "isJacketStrapped": "false"
    },
-   "open": true,
+   "open": false,
    "last_seen": "12/15/2026",
    "pdf_hash": "115c6ea47e063354",
    "pdf_lines": null
@@ -7760,7 +7760,7 @@
     "fRevised": "",
     "isJacketStrapped": "false"
    },
-   "open": true,
+   "open": false,
    "last_seen": "12/15/2026",
    "pdf_hash": "198f23c9a5b5d7ea",
    "pdf_lines": null
@@ -7783,7 +7783,7 @@
     "fRevised": "",
     "isJacketStrapped": "true"
    },
-   "open": true,
+   "open": false,
    "last_seen": "12/15/2026",
    "pdf_hash": "919cdabe0be60ab8",
    "pdf_lines": null
@@ -7806,7 +7806,7 @@
     "fRevised": "",
     "isJacketStrapped": "false"
    },
-   "open": true,
+   "open": false,
    "last_seen": "12/15/2026",
    "pdf_hash": "d243acba8f4f7641",
    "pdf_lines": null
@@ -7814,7 +7814,7 @@
   "500865": {
    "first_seen": "12/12/2026",
    "fields": {
-    "id": 13,
+    "id": 2,
     "jobId": 656795,
     "rfqFile": null,
     "jacketNumber": "500865",
@@ -7837,7 +7837,7 @@
   "501244": {
    "first_seen": "12/12/2026",
    "fields": {
-    "id": 19,
+    "id": 8,
     "jobId": 657207,
     "rfqFile": null,
     "jacketNumber": "501244",
@@ -7860,7 +7860,7 @@
   "501288": {
    "first_seen": "12/12/2026",
    "fields": {
-    "id": 23,
+    "id": 12,
     "jobId": 657254,
     "rfqFile": null,
     "jacketNumber": "501288",
@@ -7883,7 +7883,7 @@
   "472203": {
    "first_seen": "12/12/2026",
    "fields": {
-    "id": 35,
+    "id": 24,
     "jobId": 656749,
     "rfqFile": null,
     "jacketNumber": "472203",
@@ -7921,7 +7921,7 @@
     "fRevised": "",
     "isJacketStrapped": "false"
    },
-   "open": true,
+   "open": false,
    "last_seen": "12/15/2026",
    "pdf_hash": "a62b803b2bc6346f",
    "pdf_lines": null
@@ -7944,7 +7944,7 @@
     "fRevised": "",
     "isJacketStrapped": "false"
    },
-   "open": true,
+   "open": false,
    "last_seen": "12/15/2026",
    "pdf_hash": "e14e664830801541",
    "pdf_lines": null
@@ -7967,7 +7967,7 @@
     "fRevised": "",
     "isJacketStrapped": "true"
    },
-   "open": true,
+   "open": false,
    "last_seen": "12/15/2026",
    "pdf_hash": "85262aa92d71f328",
    "pdf_lines": null
@@ -7975,7 +7975,7 @@
   "441456": {
    "first_seen": "12/15/2026",
    "fields": {
-    "id": 11,
+    "id": 0,
     "jobId": 656729,
     "rfqFile": null,
     "jacketNumber": "441456",
@@ -7998,7 +7998,7 @@
   "472216": {
    "first_seen": "12/15/2026",
    "fields": {
-    "id": 12,
+    "id": 1,
     "jobId": 657269,
     "rfqFile": null,
     "jacketNumber": "472216",
@@ -8021,7 +8021,7 @@
   "501015": {
    "first_seen": "12/15/2026",
    "fields": {
-    "id": 14,
+    "id": 3,
     "jobId": 656963,
     "rfqFile": null,
     "jacketNumber": "501015",
@@ -8044,7 +8044,7 @@
   "501147": {
    "first_seen": "12/15/2026",
    "fields": {
-    "id": 15,
+    "id": 4,
     "jobId": 657109,
     "rfqFile": null,
     "jacketNumber": "501147",
@@ -8067,7 +8067,7 @@
   "501223": {
    "first_seen": "12/15/2026",
    "fields": {
-    "id": 16,
+    "id": 5,
     "jobId": 657175,
     "rfqFile": null,
     "jacketNumber": "501223",
@@ -8090,7 +8090,7 @@
   "501233": {
    "first_seen": "12/15/2026",
    "fields": {
-    "id": 17,
+    "id": 6,
     "jobId": 657197,
     "rfqFile": null,
     "jacketNumber": "501233",
@@ -8113,7 +8113,7 @@
   "501234": {
    "first_seen": "12/15/2026",
    "fields": {
-    "id": 18,
+    "id": 7,
     "jobId": 657199,
     "rfqFile": null,
     "jacketNumber": "501234",
@@ -8136,7 +8136,7 @@
   "501254": {
    "first_seen": "12/15/2026",
    "fields": {
-    "id": 20,
+    "id": 9,
     "jobId": 657220,
     "rfqFile": null,
     "jacketNumber": "501254",
@@ -8159,7 +8159,7 @@
   "501255": {
    "first_seen": "12/15/2026",
    "fields": {
-    "id": 21,
+    "id": 10,
     "jobId": 657219,
     "rfqFile": null,
     "jacketNumber": "501255",
@@ -8182,7 +8182,7 @@
   "501257": {
    "first_seen": "12/15/2026",
    "fields": {
-    "id": 22,
+    "id": 11,
     "jobId": 657223,
     "rfqFile": null,
     "jacketNumber": "501257",
@@ -8205,7 +8205,7 @@
   "501292": {
    "first_seen": "12/15/2026",
    "fields": {
-    "id": 24,
+    "id": 13,
     "jobId": 657259,
     "rfqFile": null,
     "jacketNumber": "501292",
@@ -8228,7 +8228,7 @@
   "501177": {
    "first_seen": "12/15/2026",
    "fields": {
-    "id": 26,
+    "id": 15,
     "jobId": 657144,
     "rfqFile": null,
     "jacketNumber": "501177",
@@ -8251,7 +8251,7 @@
   "501198": {
    "first_seen": "12/15/2026",
    "fields": {
-    "id": 27,
+    "id": 16,
     "jobId": 657160,
     "rfqFile": null,
     "jacketNumber": "501198",
@@ -8274,7 +8274,7 @@
   "501201": {
    "first_seen": "12/15/2026",
    "fields": {
-    "id": 28,
+    "id": 17,
     "jobId": 657163,
     "rfqFile": null,
     "jacketNumber": "501201",
@@ -8297,7 +8297,7 @@
   "501260": {
    "first_seen": "12/15/2026",
    "fields": {
-    "id": 29,
+    "id": 18,
     "jobId": 657224,
     "rfqFile": null,
     "jacketNumber": "501260",
@@ -8320,7 +8320,7 @@
   "501264": {
    "first_seen": "12/15/2026",
    "fields": {
-    "id": 30,
+    "id": 19,
     "jobId": 657229,
     "rfqFile": null,
     "jacketNumber": "501264",
@@ -8343,7 +8343,7 @@
   "501298": {
    "first_seen": "12/15/2026",
    "fields": {
-    "id": 31,
+    "id": 20,
     "jobId": 657265,
     "rfqFile": null,
     "jacketNumber": "501298",
@@ -8366,7 +8366,7 @@
   "472215": {
    "first_seen": "12/15/2026",
    "fields": {
-    "id": 32,
+    "id": 21,
     "jobId": 657268,
     "rfqFile": null,
     "jacketNumber": "472215",
@@ -8389,7 +8389,7 @@
   "501273": {
    "first_seen": "12/15/2026",
    "fields": {
-    "id": 33,
+    "id": 22,
     "jobId": 657237,
     "rfqFile": null,
     "jacketNumber": "501273",
@@ -8412,7 +8412,7 @@
   "501278": {
    "first_seen": "12/15/2026",
    "fields": {
-    "id": 34,
+    "id": 23,
     "jobId": 657243,
     "rfqFile": null,
     "jacketNumber": "501278",
@@ -8435,7 +8435,7 @@
   "472217": {
    "first_seen": "12/15/2026",
    "fields": {
-    "id": 36,
+    "id": 25,
     "jobId": 657270,
     "rfqFile": null,
     "jacketNumber": "472217",
@@ -8458,7 +8458,7 @@
   "501224": {
    "first_seen": "12/15/2026",
    "fields": {
-    "id": 38,
+    "id": 27,
     "jobId": 657180,
     "rfqFile": null,
     "jacketNumber": "501224",
@@ -8481,7 +8481,7 @@
   "501230": {
    "first_seen": "12/15/2026",
    "fields": {
-    "id": 39,
+    "id": 28,
     "jobId": 657194,
     "rfqFile": null,
     "jacketNumber": "501230",
@@ -8504,7 +8504,7 @@
   "501246": {
    "first_seen": "12/15/2026",
    "fields": {
-    "id": 41,
+    "id": 32,
     "jobId": 657208,
     "rfqFile": null,
     "jacketNumber": "501246",
@@ -8527,7 +8527,7 @@
   "501247": {
    "first_seen": "12/15/2026",
    "fields": {
-    "id": 42,
+    "id": 33,
     "jobId": 657210,
     "rfqFile": null,
     "jacketNumber": "501247",
@@ -8550,7 +8550,7 @@
   "472205": {
    "first_seen": "12/15/2026",
    "fields": {
-    "id": 44,
+    "id": 37,
     "jobId": 656751,
     "rfqFile": null,
     "jacketNumber": "472205",
@@ -8573,7 +8573,7 @@
   "501274": {
    "first_seen": "12/15/2026",
    "fields": {
-    "id": 45,
+    "id": 38,
     "jobId": 657238,
     "rfqFile": null,
     "jacketNumber": "501274",
@@ -8596,7 +8596,7 @@
   "472184": {
    "first_seen": "12/15/2026",
    "fields": {
-    "id": 47,
+    "id": 40,
     "jobId": 653711,
     "rfqFile": null,
     "jacketNumber": "472184",
@@ -8614,6 +8614,98 @@
    "open": true,
    "last_seen": "12/15/2026",
    "pdf_hash": "8189ea517f0828d8",
+   "pdf_lines": null
+  },
+  "501304": {
+   "first_seen": "12/15/2026",
+   "fields": {
+    "id": 29,
+    "jobId": 657275,
+    "rfqFile": null,
+    "jacketNumber": "501304",
+    "officeName": "Government Publishing and Print Procurement",
+    "quoteDueDate": "2026-12-16T10:00:00",
+    "datePosted": "2026-12-15T07:56:19",
+    "productType": "Books",
+    "title": "Aton Command Cadre",
+    "totalQuantity": "120",
+    "shipDeliveryDate": "2027-02-01T00:00:00",
+    "enterQuote": "501304",
+    "fRevised": "",
+    "isJacketStrapped": "true"
+   },
+   "open": true,
+   "last_seen": "12/15/2026",
+   "pdf_hash": "1d5af9a00dbaeee2",
+   "pdf_lines": null
+  },
+  "501269": {
+   "first_seen": "12/15/2026",
+   "fields": {
+    "id": 34,
+    "jobId": 657234,
+    "rfqFile": null,
+    "jacketNumber": "501269",
+    "officeName": "Government Publishing and Print Procurement",
+    "quoteDueDate": "2026-12-16T11:00:00",
+    "datePosted": "2026-12-15T09:35:22",
+    "productType": "Forms",
+    "title": "MTRP Certificate Books ",
+    "totalQuantity": "325",
+    "shipDeliveryDate": "2027-01-08T00:00:00",
+    "enterQuote": "501269",
+    "fRevised": "",
+    "isJacketStrapped": "false"
+   },
+   "open": true,
+   "last_seen": "12/15/2026",
+   "pdf_hash": "5bc0d34c3fe7cbe6",
+   "pdf_lines": null
+  },
+  "501310": {
+   "first_seen": "12/15/2026",
+   "fields": {
+    "id": 35,
+    "jobId": 657280,
+    "rfqFile": null,
+    "jacketNumber": "501310",
+    "officeName": "Government Publishing and Print Procurement",
+    "quoteDueDate": "2026-12-16T11:00:00",
+    "datePosted": "2026-12-15T08:25:01",
+    "productType": "Pamphlets",
+    "title": "Advance Care Directive Booklet ",
+    "totalQuantity": "1002",
+    "shipDeliveryDate": "2027-01-04T00:00:00",
+    "enterQuote": "501310",
+    "fRevised": "",
+    "isJacketStrapped": "false"
+   },
+   "open": true,
+   "last_seen": "12/15/2026",
+   "pdf_hash": "2d5b7bf8184e88aa",
+   "pdf_lines": null
+  },
+  "472212": {
+   "first_seen": "12/15/2026",
+   "fields": {
+    "id": 41,
+    "jobId": 656764,
+    "rfqFile": null,
+    "jacketNumber": "472212",
+    "officeName": "Government Publishing and Print Procurement",
+    "quoteDueDate": "2026-12-17T12:00:00",
+    "datePosted": "2026-12-15T09:47:16",
+    "productType": "Other",
+    "title": "Shirts ",
+    "totalQuantity": "3430",
+    "shipDeliveryDate": "2027-02-26T00:00:00",
+    "enterQuote": "472212",
+    "fRevised": "",
+    "isJacketStrapped": "false"
+   },
+   "open": true,
+   "last_seen": "12/15/2026",
+   "pdf_hash": "4a501d05aa6d9f58",
    "pdf_lines": null
   }
  },
