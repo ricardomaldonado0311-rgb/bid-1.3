@@ -5897,7 +5897,7 @@
     "fRevised": " R-1",
     "isJacketStrapped": "false"
    },
-   "open": true,
+   "open": false,
    "last_seen": "12/12/2026",
    "pdf_hash": "e8ddfc248650785d",
    "pdf_lines": null
@@ -6250,24 +6250,24 @@
   "472196": {
    "first_seen": "12/04/2026",
    "fields": {
-    "id": 12,
+    "id": 43,
     "jobId": 656742,
     "rfqFile": null,
     "jacketNumber": "472196",
     "officeName": "Government Publishing and Print Procurement",
-    "quoteDueDate": "2026-12-08T12:00:00",
-    "datePosted": "2026-12-03T16:46:09",
+    "quoteDueDate": "2026-12-16T12:00:00",
+    "datePosted": "2026-12-14T07:54:30",
     "productType": "Other",
     "title": "Inflatables ",
     "totalQuantity": "21",
     "shipDeliveryDate": "2027-02-26T00:00:00",
     "enterQuote": "472196",
-    "fRevised": "",
+    "fRevised": " R-1",
     "isJacketStrapped": "false"
    },
-   "open": false,
-   "last_seen": "12/08/2026",
-   "pdf_hash": "3e2ab6ef46e8f487",
+   "open": true,
+   "last_seen": "12/15/2026",
+   "pdf_hash": "df6b778616da5038",
    "pdf_lines": null
   },
   "472197": {
@@ -6779,24 +6779,24 @@
   "500930": {
    "first_seen": "12/08/2026",
    "fields": {
-    "id": 3,
+    "id": 40,
     "jobId": 656872,
     "rfqFile": null,
     "jacketNumber": "500930",
     "officeName": "Government Publishing and Print Procurement",
-    "quoteDueDate": "2026-12-10T11:00:00",
-    "datePosted": "2026-12-08T14:47:44",
+    "quoteDueDate": "2026-12-16T11:00:00",
+    "datePosted": "2026-12-14T11:26:16",
     "productType": "Envelopes",
-    "title": "ED-1728(FE) - Education Surveys Full-Size Envelope ",
+    "title": "ED-1728(FE) - Education Surveys Full-Size Envelope",
     "totalQuantity": "65000",
     "shipDeliveryDate": "2027-03-31T00:00:00",
     "enterQuote": "500930",
-    "fRevised": "",
+    "fRevised": " R-1",
     "isJacketStrapped": "true"
    },
-   "open": false,
-   "last_seen": "12/10/2026",
-   "pdf_hash": "29e26b581d87a0c5",
+   "open": true,
+   "last_seen": "12/15/2026",
+   "pdf_hash": "b3c8cc3ebe00338f",
    "pdf_lines": null
   },
   "501086": {
@@ -6871,24 +6871,24 @@
   "471739": {
    "first_seen": "12/08/2026",
    "fields": {
-    "id": 20,
+    "id": 46,
     "jobId": 648873,
     "rfqFile": null,
     "jacketNumber": "471739",
     "officeName": "Government Publishing and Print Procurement",
-    "quoteDueDate": "2026-12-11T14:00:00",
-    "datePosted": "2026-12-10T10:18:57",
+    "quoteDueDate": "2026-12-16T14:00:00",
+    "datePosted": "2026-12-14T21:01:50",
     "productType": "Other",
     "title": "CUSTOM 25OZ SHAKER ",
     "totalQuantity": "1",
     "shipDeliveryDate": "2027-03-05T00:00:00",
     "enterQuote": "471739",
-    "fRevised": " R-2",
+    "fRevised": " R-3",
     "isJacketStrapped": "false"
    },
-   "open": false,
-   "last_seen": "12/11/2026",
-   "pdf_hash": "6e78546688748a91",
+   "open": true,
+   "last_seen": "12/15/2026",
+   "pdf_hash": "8c1793cf7c8aa30b",
    "pdf_lines": null
   },
   "472183": {
@@ -7300,7 +7300,7 @@
     "fRevised": "",
     "isJacketStrapped": "false"
    },
-   "open": true,
+   "open": false,
    "last_seen": "12/12/2026",
    "pdf_hash": "0a36eba1d3aafc9c",
    "pdf_lines": null
@@ -7323,7 +7323,7 @@
     "fRevised": "",
     "isJacketStrapped": "false"
    },
-   "open": true,
+   "open": false,
    "last_seen": "12/12/2026",
    "pdf_hash": "548daa728c09fd44",
    "pdf_lines": null
@@ -7346,7 +7346,7 @@
     "fRevised": "",
     "isJacketStrapped": "false"
    },
-   "open": true,
+   "open": false,
    "last_seen": "12/12/2026",
    "pdf_hash": "4bf518578653852e",
    "pdf_lines": null
@@ -7369,7 +7369,7 @@
     "fRevised": "",
     "isJacketStrapped": "false"
    },
-   "open": true,
+   "open": false,
    "last_seen": "12/12/2026",
    "pdf_hash": "a0472ee09957d6d5",
    "pdf_lines": null
@@ -7392,7 +7392,7 @@
     "fRevised": "",
     "isJacketStrapped": "false"
    },
-   "open": true,
+   "open": false,
    "last_seen": "12/12/2026",
    "pdf_hash": "f8748d431211b32e",
    "pdf_lines": null
@@ -7415,7 +7415,7 @@
     "fRevised": "",
     "isJacketStrapped": "false"
    },
-   "open": true,
+   "open": false,
    "last_seen": "12/12/2026",
    "pdf_hash": "68b3812baea57360",
    "pdf_lines": null
@@ -7438,7 +7438,7 @@
     "fRevised": "",
     "isJacketStrapped": "false"
    },
-   "open": true,
+   "open": false,
    "last_seen": "12/12/2026",
    "pdf_hash": "9baf196ad73a4ff8",
    "pdf_lines": null
@@ -7461,7 +7461,7 @@
     "fRevised": "",
     "isJacketStrapped": "false"
    },
-   "open": true,
+   "open": false,
    "last_seen": "12/12/2026",
    "pdf_hash": "846a067a7407d83a",
    "pdf_lines": null
@@ -7469,7 +7469,7 @@
   "501075": {
    "first_seen": "12/11/2026",
    "fields": {
-    "id": 16,
+    "id": 0,
     "jobId": 657028,
     "rfqFile": null,
     "jacketNumber": "501075",
@@ -7485,14 +7485,14 @@
     "isJacketStrapped": "false"
    },
    "open": true,
-   "last_seen": "12/12/2026",
+   "last_seen": "12/15/2026",
    "pdf_hash": "c9a7e3096fca2a63",
    "pdf_lines": null
   },
   "501165": {
    "first_seen": "12/11/2026",
    "fields": {
-    "id": 18,
+    "id": 3,
     "jobId": 657126,
     "rfqFile": null,
     "jacketNumber": "501165",
@@ -7508,14 +7508,14 @@
     "isJacketStrapped": "false"
    },
    "open": true,
-   "last_seen": "12/12/2026",
+   "last_seen": "12/15/2026",
    "pdf_hash": "66a1207e4f8a0d17",
    "pdf_lines": null
   },
   "501187": {
    "first_seen": "12/11/2026",
    "fields": {
-    "id": 19,
+    "id": 4,
     "jobId": 657148,
     "rfqFile": null,
     "jacketNumber": "501187",
@@ -7531,14 +7531,14 @@
     "isJacketStrapped": "false"
    },
    "open": true,
-   "last_seen": "12/12/2026",
+   "last_seen": "12/15/2026",
    "pdf_hash": "15bb20126ed67b77",
    "pdf_lines": null
   },
   "500680": {
    "first_seen": "12/11/2026",
    "fields": {
-    "id": 27,
+    "id": 37,
     "jobId": 655581,
     "rfqFile": null,
     "jacketNumber": "500680",
@@ -7554,7 +7554,7 @@
     "isJacketStrapped": "false"
    },
    "open": true,
-   "last_seen": "12/12/2026",
+   "last_seen": "12/15/2026",
    "pdf_hash": "fd8e64570e550e21",
    "pdf_lines": null
   },
@@ -7566,19 +7566,19 @@
     "rfqFile": null,
     "jacketNumber": "501085",
     "officeName": "Government Publishing and Print Procurement",
-    "quoteDueDate": "2026-12-14T10:00:00",
-    "datePosted": "2026-12-11T16:43:09",
+    "quoteDueDate": "2026-12-15T10:00:00",
+    "datePosted": "2026-12-14T14:51:48",
     "productType": "Other",
     "title": "Informational Magnets for Veterans ",
     "totalQuantity": "10000",
     "shipDeliveryDate": "2026-12-31T00:00:00",
     "enterQuote": "501085",
-    "fRevised": "",
+    "fRevised": " R-1",
     "isJacketStrapped": "false"
    },
    "open": true,
-   "last_seen": "12/12/2026",
-   "pdf_hash": "1efbdbd3341e8da3",
+   "last_seen": "12/15/2026",
+   "pdf_hash": "c8af617057976b36",
    "pdf_lines": null
   },
   "501174": {
@@ -7599,7 +7599,7 @@
     "fRevised": "",
     "isJacketStrapped": "false"
    },
-   "open": true,
+   "open": false,
    "last_seen": "12/12/2026",
    "pdf_hash": "3cbc588a47c6b884",
    "pdf_lines": null
@@ -7622,7 +7622,7 @@
     "fRevised": "",
     "isJacketStrapped": "false"
    },
-   "open": true,
+   "open": false,
    "last_seen": "12/12/2026",
    "pdf_hash": "a42e66654665183e",
    "pdf_lines": null
@@ -7630,13 +7630,13 @@
   "501138": {
    "first_seen": "12/12/2026",
    "fields": {
-    "id": 10,
+    "id": 25,
     "jobId": 657217,
     "rfqFile": null,
     "jacketNumber": "501138",
     "officeName": "Government Publishing and Print Procurement",
-    "quoteDueDate": "2026-12-14T12:00:00",
-    "datePosted": "2026-12-11T11:44:31",
+    "quoteDueDate": "2026-12-15T12:00:00",
+    "datePosted": "2026-12-14T14:02:19",
     "productType": "Other",
     "title": "VTS Vehicle Wrap - 2 Ford Transits ",
     "totalQuantity": "2",
@@ -7646,7 +7646,7 @@
     "isJacketStrapped": "true"
    },
    "open": true,
-   "last_seen": "12/12/2026",
+   "last_seen": "12/15/2026",
    "pdf_hash": "dd13489f568fd915",
    "pdf_lines": null
   },
@@ -7668,7 +7668,7 @@
     "fRevised": "",
     "isJacketStrapped": "false"
    },
-   "open": true,
+   "open": false,
    "last_seen": "12/12/2026",
    "pdf_hash": "9c35153767411822",
    "pdf_lines": null
@@ -7691,7 +7691,7 @@
     "fRevised": "",
     "isJacketStrapped": "false"
    },
-   "open": true,
+   "open": false,
    "last_seen": "12/12/2026",
    "pdf_hash": "7613d9d81ad54e5a",
    "pdf_lines": null
@@ -7714,7 +7714,7 @@
     "fRevised": "",
     "isJacketStrapped": "false"
    },
-   "open": true,
+   "open": false,
    "last_seen": "12/12/2026",
    "pdf_hash": "25c2e022e12ed184",
    "pdf_lines": null
@@ -7722,7 +7722,7 @@
   "501158": {
    "first_seen": "12/12/2026",
    "fields": {
-    "id": 17,
+    "id": 2,
     "jobId": 657120,
     "rfqFile": null,
     "jacketNumber": "501158",
@@ -7738,14 +7738,14 @@
     "isJacketStrapped": "false"
    },
    "open": true,
-   "last_seen": "12/12/2026",
+   "last_seen": "12/15/2026",
    "pdf_hash": "115c6ea47e063354",
    "pdf_lines": null
   },
   "501236": {
    "first_seen": "12/12/2026",
    "fields": {
-    "id": 20,
+    "id": 6,
     "jobId": 657200,
     "rfqFile": null,
     "jacketNumber": "501236",
@@ -7761,14 +7761,14 @@
     "isJacketStrapped": "false"
    },
    "open": true,
-   "last_seen": "12/12/2026",
+   "last_seen": "12/15/2026",
    "pdf_hash": "198f23c9a5b5d7ea",
    "pdf_lines": null
   },
   "501239": {
    "first_seen": "12/12/2026",
    "fields": {
-    "id": 21,
+    "id": 7,
     "jobId": 657203,
     "rfqFile": null,
     "jacketNumber": "501239",
@@ -7784,14 +7784,14 @@
     "isJacketStrapped": "true"
    },
    "open": true,
-   "last_seen": "12/12/2026",
+   "last_seen": "12/15/2026",
    "pdf_hash": "919cdabe0be60ab8",
    "pdf_lines": null
   },
   "501245": {
    "first_seen": "12/12/2026",
    "fields": {
-    "id": 22,
+    "id": 8,
     "jobId": 657209,
     "rfqFile": null,
     "jacketNumber": "501245",
@@ -7807,14 +7807,14 @@
     "isJacketStrapped": "false"
    },
    "open": true,
-   "last_seen": "12/12/2026",
+   "last_seen": "12/15/2026",
    "pdf_hash": "d243acba8f4f7641",
    "pdf_lines": null
   },
   "500865": {
    "first_seen": "12/12/2026",
    "fields": {
-    "id": 23,
+    "id": 13,
     "jobId": 656795,
     "rfqFile": null,
     "jacketNumber": "500865",
@@ -7830,14 +7830,14 @@
     "isJacketStrapped": "false"
    },
    "open": true,
-   "last_seen": "12/12/2026",
+   "last_seen": "12/15/2026",
    "pdf_hash": "a04777de0a055893",
    "pdf_lines": null
   },
   "501244": {
    "first_seen": "12/12/2026",
    "fields": {
-    "id": 24,
+    "id": 19,
     "jobId": 657207,
     "rfqFile": null,
     "jacketNumber": "501244",
@@ -7853,20 +7853,20 @@
     "isJacketStrapped": "true"
    },
    "open": true,
-   "last_seen": "12/12/2026",
+   "last_seen": "12/15/2026",
    "pdf_hash": "43962f44f6ff011d",
    "pdf_lines": null
   },
   "501288": {
    "first_seen": "12/12/2026",
    "fields": {
-    "id": 25,
+    "id": 23,
     "jobId": 657254,
     "rfqFile": null,
     "jacketNumber": "501288",
     "officeName": "Government Publishing and Print Procurement",
     "quoteDueDate": "2026-12-15T11:00:00",
-    "datePosted": "2026-12-11T19:13:33",
+    "datePosted": "2026-12-14T11:46:48",
     "productType": "Forms",
     "title": "TM 9-1005-482-10, DRAFT ",
     "totalQuantity": "2912",
@@ -7876,14 +7876,14 @@
     "isJacketStrapped": "false"
    },
    "open": true,
-   "last_seen": "12/12/2026",
+   "last_seen": "12/15/2026",
    "pdf_hash": "d18cd783521e1d64",
    "pdf_lines": null
   },
   "472203": {
    "first_seen": "12/12/2026",
    "fields": {
-    "id": 26,
+    "id": 35,
     "jobId": 656749,
     "rfqFile": null,
     "jacketNumber": "472203",
@@ -7899,8 +7899,721 @@
     "isJacketStrapped": "false"
    },
    "open": true,
-   "last_seen": "12/12/2026",
+   "last_seen": "12/15/2026",
    "pdf_hash": "34abc169934ee75c",
+   "pdf_lines": null
+  },
+  "501203": {
+   "first_seen": "12/15/2026",
+   "fields": {
+    "id": 5,
+    "jobId": 657165,
+    "rfqFile": null,
+    "jacketNumber": "501203",
+    "officeName": "Government Publishing and Print Procurement",
+    "quoteDueDate": "2026-12-15T10:00:00",
+    "datePosted": "2026-12-14T16:06:04",
+    "productType": "Books",
+    "title": "ST-1000 STUDENT HANDBOOK NEW VERSION (FY27)",
+    "totalQuantity": "1",
+    "shipDeliveryDate": "2026-12-31T00:00:00",
+    "enterQuote": "501203",
+    "fRevised": "",
+    "isJacketStrapped": "false"
+   },
+   "open": true,
+   "last_seen": "12/15/2026",
+   "pdf_hash": "a62b803b2bc6346f",
+   "pdf_lines": null
+  },
+  "501261": {
+   "first_seen": "12/15/2026",
+   "fields": {
+    "id": 9,
+    "jobId": 657226,
+    "rfqFile": null,
+    "jacketNumber": "501261",
+    "officeName": "Government Publishing and Print Procurement",
+    "quoteDueDate": "2026-12-15T10:00:00",
+    "datePosted": "2026-12-14T10:30:17",
+    "productType": "Banners",
+    "title": "Outdoor Banner: Force Maps Castillo ",
+    "totalQuantity": "1",
+    "shipDeliveryDate": "2027-01-14T00:00:00",
+    "enterQuote": "501261",
+    "fRevised": "",
+    "isJacketStrapped": "false"
+   },
+   "open": true,
+   "last_seen": "12/15/2026",
+   "pdf_hash": "e14e664830801541",
+   "pdf_lines": null
+  },
+  "501284": {
+   "first_seen": "12/15/2026",
+   "fields": {
+    "id": 10,
+    "jobId": 657249,
+    "rfqFile": null,
+    "jacketNumber": "501284",
+    "officeName": "Government Publishing and Print Procurement",
+    "quoteDueDate": "2026-12-15T10:00:00",
+    "datePosted": "2026-12-14T10:10:53",
+    "productType": "Envelopes",
+    "title": "9 1/2 x 4.125 envelope without window  ",
+    "totalQuantity": "3000",
+    "shipDeliveryDate": "2027-01-11T00:00:00",
+    "enterQuote": "501284",
+    "fRevised": "",
+    "isJacketStrapped": "true"
+   },
+   "open": true,
+   "last_seen": "12/15/2026",
+   "pdf_hash": "85262aa92d71f328",
+   "pdf_lines": null
+  },
+  "441456": {
+   "first_seen": "12/15/2026",
+   "fields": {
+    "id": 11,
+    "jobId": 656729,
+    "rfqFile": null,
+    "jacketNumber": "441456",
+    "officeName": "Government Publishing and Print Procurement",
+    "quoteDueDate": "2026-12-15T11:00:00",
+    "datePosted": "2026-12-14T13:54:30",
+    "productType": "Promotional Items",
+    "title": "1/4 Zip Pullover ",
+    "totalQuantity": "120",
+    "shipDeliveryDate": "2027-01-29T00:00:00",
+    "enterQuote": "441456",
+    "fRevised": "",
+    "isJacketStrapped": "false"
+   },
+   "open": true,
+   "last_seen": "12/15/2026",
+   "pdf_hash": "b6b72f3560b6af71",
+   "pdf_lines": null
+  },
+  "472216": {
+   "first_seen": "12/15/2026",
+   "fields": {
+    "id": 12,
+    "jobId": 657269,
+    "rfqFile": null,
+    "jacketNumber": "472216",
+    "officeName": "Government Publishing and Print Procurement",
+    "quoteDueDate": "2026-12-15T11:00:00",
+    "datePosted": "2026-12-14T11:53:03",
+    "productType": "Other",
+    "title": "CUSTOM PRINTED 30 X 60 FULL COLOR TOWEL ",
+    "totalQuantity": "1",
+    "shipDeliveryDate": "2027-03-10T00:00:00",
+    "enterQuote": "472216",
+    "fRevised": "",
+    "isJacketStrapped": "false"
+   },
+   "open": true,
+   "last_seen": "12/15/2026",
+   "pdf_hash": "2c2b40436f939f3f",
+   "pdf_lines": null
+  },
+  "501015": {
+   "first_seen": "12/15/2026",
+   "fields": {
+    "id": 14,
+    "jobId": 656963,
+    "rfqFile": null,
+    "jacketNumber": "501015",
+    "officeName": "Government Publishing and Print Procurement",
+    "quoteDueDate": "2026-12-15T11:00:00",
+    "datePosted": "2026-12-14T16:01:55",
+    "productType": "Other",
+    "title": "Adult Winter Beanie ",
+    "totalQuantity": "5000",
+    "shipDeliveryDate": "2027-01-29T00:00:00",
+    "enterQuote": "501015",
+    "fRevised": "",
+    "isJacketStrapped": "false"
+   },
+   "open": true,
+   "last_seen": "12/15/2026",
+   "pdf_hash": "b9165a9d3d197ee3",
+   "pdf_lines": null
+  },
+  "501147": {
+   "first_seen": "12/15/2026",
+   "fields": {
+    "id": 15,
+    "jobId": 657109,
+    "rfqFile": null,
+    "jacketNumber": "501147",
+    "officeName": "Government Publishing and Print Procurement",
+    "quoteDueDate": "2026-12-15T11:00:00",
+    "datePosted": "2026-12-14T13:04:17",
+    "productType": "Pamphlets",
+    "title": "Chincoteague Jr. Refuge Manager 2026 ",
+    "totalQuantity": "3002",
+    "shipDeliveryDate": "2027-01-15T00:00:00",
+    "enterQuote": "501147",
+    "fRevised": "",
+    "isJacketStrapped": "false"
+   },
+   "open": true,
+   "last_seen": "12/15/2026",
+   "pdf_hash": "b858247f156e5a99",
+   "pdf_lines": null
+  },
+  "501223": {
+   "first_seen": "12/15/2026",
+   "fields": {
+    "id": 16,
+    "jobId": 657175,
+    "rfqFile": null,
+    "jacketNumber": "501223",
+    "officeName": "Government Publishing and Print Procurement",
+    "quoteDueDate": "2026-12-15T11:00:00",
+    "datePosted": "2026-12-14T17:26:22",
+    "productType": "Other",
+    "title": "SBIR pop-up banners ",
+    "totalQuantity": "2",
+    "shipDeliveryDate": "2027-01-05T00:00:00",
+    "enterQuote": "501223",
+    "fRevised": " R-1",
+    "isJacketStrapped": "false"
+   },
+   "open": true,
+   "last_seen": "12/15/2026",
+   "pdf_hash": "f92ec8661dd7137d",
+   "pdf_lines": null
+  },
+  "501233": {
+   "first_seen": "12/15/2026",
+   "fields": {
+    "id": 17,
+    "jobId": 657197,
+    "rfqFile": null,
+    "jacketNumber": "501233",
+    "officeName": "Government Publishing and Print Procurement",
+    "quoteDueDate": "2026-12-15T11:00:00",
+    "datePosted": "2026-12-12T10:53:29",
+    "productType": "Banners",
+    "title": "Hitchcock Flag Banners ",
+    "totalQuantity": "6",
+    "shipDeliveryDate": "2027-01-14T00:00:00",
+    "enterQuote": "501233",
+    "fRevised": "",
+    "isJacketStrapped": "true"
+   },
+   "open": true,
+   "last_seen": "12/15/2026",
+   "pdf_hash": "6b1beb04bfc296cc",
+   "pdf_lines": null
+  },
+  "501234": {
+   "first_seen": "12/15/2026",
+   "fields": {
+    "id": 18,
+    "jobId": 657199,
+    "rfqFile": null,
+    "jacketNumber": "501234",
+    "officeName": "Government Publishing and Print Procurement",
+    "quoteDueDate": "2026-12-15T11:00:00",
+    "datePosted": "2026-12-14T10:38:24",
+    "productType": "Forms",
+    "title": "BUSINESS CARDS ",
+    "totalQuantity": "8000",
+    "shipDeliveryDate": "2027-01-14T00:00:00",
+    "enterQuote": "501234",
+    "fRevised": " R-1",
+    "isJacketStrapped": "false"
+   },
+   "open": true,
+   "last_seen": "12/15/2026",
+   "pdf_hash": "a3330fa0bbb88d1d",
+   "pdf_lines": null
+  },
+  "501254": {
+   "first_seen": "12/15/2026",
+   "fields": {
+    "id": 20,
+    "jobId": 657220,
+    "rfqFile": null,
+    "jacketNumber": "501254",
+    "officeName": "Government Publishing and Print Procurement",
+    "quoteDueDate": "2026-12-15T11:00:00",
+    "datePosted": "2026-12-14T08:07:44",
+    "productType": "Forms",
+    "title": "Helicopter Passenger/Cargo Manifest NFES 000086 ",
+    "totalQuantity": "3000",
+    "shipDeliveryDate": "2027-01-29T00:00:00",
+    "enterQuote": "501254",
+    "fRevised": "",
+    "isJacketStrapped": "false"
+   },
+   "open": true,
+   "last_seen": "12/15/2026",
+   "pdf_hash": "831e8cdbd07b56bb",
+   "pdf_lines": null
+  },
+  "501255": {
+   "first_seen": "12/15/2026",
+   "fields": {
+    "id": 21,
+    "jobId": 657219,
+    "rfqFile": null,
+    "jacketNumber": "501255",
+    "officeName": "Government Publishing and Print Procurement",
+    "quoteDueDate": "2026-12-15T11:00:00",
+    "datePosted": "2026-12-12T09:28:58",
+    "productType": "Posters",
+    "title": "Welborn Posters 24x36",
+    "totalQuantity": "5",
+    "shipDeliveryDate": "2027-01-14T00:00:00",
+    "enterQuote": "501255",
+    "fRevised": "",
+    "isJacketStrapped": "true"
+   },
+   "open": true,
+   "last_seen": "12/15/2026",
+   "pdf_hash": "48ab4d59732467df",
+   "pdf_lines": null
+  },
+  "501257": {
+   "first_seen": "12/15/2026",
+   "fields": {
+    "id": 22,
+    "jobId": 657223,
+    "rfqFile": null,
+    "jacketNumber": "501257",
+    "officeName": "Government Publishing and Print Procurement",
+    "quoteDueDate": "2026-12-15T11:00:00",
+    "datePosted": "2026-12-14T11:01:38",
+    "productType": "Forms",
+    "title": "Full Page Flyers - Smith ",
+    "totalQuantity": "200",
+    "shipDeliveryDate": "2027-01-14T00:00:00",
+    "enterQuote": "501257",
+    "fRevised": "",
+    "isJacketStrapped": "true"
+   },
+   "open": true,
+   "last_seen": "12/15/2026",
+   "pdf_hash": "99cdcb9ca20f7d43",
+   "pdf_lines": null
+  },
+  "501292": {
+   "first_seen": "12/15/2026",
+   "fields": {
+    "id": 24,
+    "jobId": 657259,
+    "rfqFile": null,
+    "jacketNumber": "501292",
+    "officeName": "Government Publishing and Print Procurement",
+    "quoteDueDate": "2026-12-15T11:00:00",
+    "datePosted": "2026-12-14T10:50:03",
+    "productType": "Pamphlets",
+    "title": "2026 RECRUIT TRAINING POCKET GUIDE ",
+    "totalQuantity": "2000",
+    "shipDeliveryDate": "2027-02-01T00:00:00",
+    "enterQuote": "501292",
+    "fRevised": "",
+    "isJacketStrapped": "false"
+   },
+   "open": true,
+   "last_seen": "12/15/2026",
+   "pdf_hash": "2d0e1e3119f7f931",
+   "pdf_lines": null
+  },
+  "501177": {
+   "first_seen": "12/15/2026",
+   "fields": {
+    "id": 26,
+    "jobId": 657144,
+    "rfqFile": null,
+    "jacketNumber": "501177",
+    "officeName": "Government Publishing and Print Procurement",
+    "quoteDueDate": "2026-12-15T12:00:00",
+    "datePosted": "2026-12-14T15:56:28",
+    "productType": "Other",
+    "title": "TAMC Patient Glass Dry Erase communication Board",
+    "totalQuantity": "140",
+    "shipDeliveryDate": "2027-01-15T00:00:00",
+    "enterQuote": "501177",
+    "fRevised": "",
+    "isJacketStrapped": "false"
+   },
+   "open": true,
+   "last_seen": "12/15/2026",
+   "pdf_hash": "42980b9f34a8fd96",
+   "pdf_lines": null
+  },
+  "501198": {
+   "first_seen": "12/15/2026",
+   "fields": {
+    "id": 27,
+    "jobId": 657160,
+    "rfqFile": null,
+    "jacketNumber": "501198",
+    "officeName": "Government Publishing and Print Procurement",
+    "quoteDueDate": "2026-12-15T12:00:00",
+    "datePosted": "2026-12-13T15:43:01",
+    "productType": "Other",
+    "title": "PSNS 4840/17 (Rev 8-2026) RAMT / DSO: 978763 ",
+    "totalQuantity": "20000",
+    "shipDeliveryDate": "2027-01-29T00:00:00",
+    "enterQuote": "501198",
+    "fRevised": "",
+    "isJacketStrapped": "false"
+   },
+   "open": true,
+   "last_seen": "12/15/2026",
+   "pdf_hash": "8f0cf0a753129ae0",
+   "pdf_lines": null
+  },
+  "501201": {
+   "first_seen": "12/15/2026",
+   "fields": {
+    "id": 28,
+    "jobId": 657163,
+    "rfqFile": null,
+    "jacketNumber": "501201",
+    "officeName": "Government Publishing and Print Procurement",
+    "quoteDueDate": "2026-12-15T12:00:00",
+    "datePosted": "2026-12-14T12:50:27",
+    "productType": "Pamphlets",
+    "title": "WTRP CBT SUDs Patient Workbook",
+    "totalQuantity": "100",
+    "shipDeliveryDate": "2027-01-04T00:00:00",
+    "enterQuote": "501201",
+    "fRevised": "",
+    "isJacketStrapped": "false"
+   },
+   "open": true,
+   "last_seen": "12/15/2026",
+   "pdf_hash": "4330d9220b69ce65",
+   "pdf_lines": null
+  },
+  "501260": {
+   "first_seen": "12/15/2026",
+   "fields": {
+    "id": 29,
+    "jobId": 657224,
+    "rfqFile": null,
+    "jacketNumber": "501260",
+    "officeName": "Government Publishing and Print Procurement",
+    "quoteDueDate": "2026-12-15T12:00:00",
+    "datePosted": "2026-12-14T12:48:28",
+    "productType": "Maps",
+    "title": "Winter Travel Maps R4 ID PAF 2027 ",
+    "totalQuantity": "2402",
+    "shipDeliveryDate": "2027-01-04T00:00:00",
+    "enterQuote": "501260",
+    "fRevised": "",
+    "isJacketStrapped": "false"
+   },
+   "open": true,
+   "last_seen": "12/15/2026",
+   "pdf_hash": "ba5e7775a04889ff",
+   "pdf_lines": null
+  },
+  "501264": {
+   "first_seen": "12/15/2026",
+   "fields": {
+    "id": 30,
+    "jobId": 657229,
+    "rfqFile": null,
+    "jacketNumber": "501264",
+    "officeName": "Government Publishing and Print Procurement",
+    "quoteDueDate": "2026-12-15T12:00:00",
+    "datePosted": "2026-12-14T10:22:52",
+    "productType": "Other",
+    "title": "Forest Product Load Tickets R4 ID SCF 2027",
+    "totalQuantity": "40000",
+    "shipDeliveryDate": "2027-01-11T00:00:00",
+    "enterQuote": "501264",
+    "fRevised": "",
+    "isJacketStrapped": "false"
+   },
+   "open": true,
+   "last_seen": "12/15/2026",
+   "pdf_hash": "6f17beac9216fe9d",
+   "pdf_lines": null
+  },
+  "501298": {
+   "first_seen": "12/15/2026",
+   "fields": {
+    "id": 31,
+    "jobId": 657265,
+    "rfqFile": null,
+    "jacketNumber": "501298",
+    "officeName": "Government Publishing and Print Procurement",
+    "quoteDueDate": "2026-12-15T12:00:00",
+    "datePosted": "2026-12-14T12:01:33",
+    "productType": "Maps",
+    "title": "27-554 Maps ERO Field Offices, Detention Facilities, HSI Field Offices - Office ",
+    "totalQuantity": "30",
+    "shipDeliveryDate": "2026-12-30T00:00:00",
+    "enterQuote": "501298",
+    "fRevised": "",
+    "isJacketStrapped": "false"
+   },
+   "open": true,
+   "last_seen": "12/15/2026",
+   "pdf_hash": "829121c96ad2eff7",
+   "pdf_lines": null
+  },
+  "472215": {
+   "first_seen": "12/15/2026",
+   "fields": {
+    "id": 32,
+    "jobId": 657268,
+    "rfqFile": null,
+    "jacketNumber": "472215",
+    "officeName": "Government Publishing and Print Procurement",
+    "quoteDueDate": "2026-12-15T13:00:00",
+    "datePosted": "2026-12-14T12:55:05",
+    "productType": "Other",
+    "title": "CUSTOM PRINTED WATER BOTTLES ",
+    "totalQuantity": "1",
+    "shipDeliveryDate": "2027-03-10T00:00:00",
+    "enterQuote": "472215",
+    "fRevised": "",
+    "isJacketStrapped": "false"
+   },
+   "open": true,
+   "last_seen": "12/15/2026",
+   "pdf_hash": "3bd98ec6d6e2d2ea",
+   "pdf_lines": null
+  },
+  "501273": {
+   "first_seen": "12/15/2026",
+   "fields": {
+    "id": 33,
+    "jobId": 657237,
+    "rfqFile": null,
+    "jacketNumber": "501273",
+    "officeName": "Government Publishing and Print Procurement",
+    "quoteDueDate": "2026-12-15T13:00:00",
+    "datePosted": "2026-12-14T11:26:54",
+    "productType": "Envelopes",
+    "title": "9 1/2 x 4 1/8 Window Envelope #10, open side, diagonal seams ",
+    "totalQuantity": "25000",
+    "shipDeliveryDate": "2027-01-15T00:00:00",
+    "enterQuote": "501273",
+    "fRevised": "",
+    "isJacketStrapped": "false"
+   },
+   "open": true,
+   "last_seen": "12/15/2026",
+   "pdf_hash": "8e712acb8865d122",
+   "pdf_lines": null
+  },
+  "501278": {
+   "first_seen": "12/15/2026",
+   "fields": {
+    "id": 34,
+    "jobId": 657243,
+    "rfqFile": null,
+    "jacketNumber": "501278",
+    "officeName": "Government Publishing and Print Procurement",
+    "quoteDueDate": "2026-12-15T13:00:00",
+    "datePosted": "2026-12-14T12:04:17",
+    "productType": "Envelopes",
+    "title": "NO.10 WINDOW ENVELOPE, (LEFTSIDE) ",
+    "totalQuantity": "25000",
+    "shipDeliveryDate": "2027-01-15T00:00:00",
+    "enterQuote": "501278",
+    "fRevised": "",
+    "isJacketStrapped": "false"
+   },
+   "open": true,
+   "last_seen": "12/15/2026",
+   "pdf_hash": "7ab3eb9976d09fc1",
+   "pdf_lines": null
+  },
+  "472217": {
+   "first_seen": "12/15/2026",
+   "fields": {
+    "id": 36,
+    "jobId": 657270,
+    "rfqFile": null,
+    "jacketNumber": "472217",
+    "officeName": "Government Publishing and Print Procurement",
+    "quoteDueDate": "2026-12-15T15:00:00",
+    "datePosted": "2026-12-14T16:15:30",
+    "productType": "Labels/Stickers",
+    "title": "CUSTOM GLOSS STICKERS ",
+    "totalQuantity": "1",
+    "shipDeliveryDate": "2027-03-10T00:00:00",
+    "enterQuote": "472217",
+    "fRevised": "",
+    "isJacketStrapped": "false"
+   },
+   "open": true,
+   "last_seen": "12/15/2026",
+   "pdf_hash": "47615ba4ae47bc09",
+   "pdf_lines": null
+  },
+  "501224": {
+   "first_seen": "12/15/2026",
+   "fields": {
+    "id": 38,
+    "jobId": 657180,
+    "rfqFile": null,
+    "jacketNumber": "501224",
+    "officeName": "Government Publishing and Print Procurement",
+    "quoteDueDate": "2026-12-16T10:00:00",
+    "datePosted": "2026-12-14T09:16:19",
+    "productType": "Other",
+    "title": "Glass Retirement Plaques ",
+    "totalQuantity": "1000",
+    "shipDeliveryDate": "2027-01-20T00:00:00",
+    "enterQuote": "501224",
+    "fRevised": "",
+    "isJacketStrapped": "false"
+   },
+   "open": true,
+   "last_seen": "12/15/2026",
+   "pdf_hash": "f9ab55b3518d82cb",
+   "pdf_lines": null
+  },
+  "501230": {
+   "first_seen": "12/15/2026",
+   "fields": {
+    "id": 39,
+    "jobId": 657194,
+    "rfqFile": null,
+    "jacketNumber": "501230",
+    "officeName": "Government Publishing and Print Procurement",
+    "quoteDueDate": "2026-12-16T10:00:00",
+    "datePosted": "2026-12-14T08:31:08",
+    "productType": "Envelopes",
+    "title": "White L-Window Envelope #10",
+    "totalQuantity": "600000",
+    "shipDeliveryDate": "2026-12-29T00:00:00",
+    "enterQuote": "501230",
+    "fRevised": "",
+    "isJacketStrapped": "false"
+   },
+   "open": true,
+   "last_seen": "12/15/2026",
+   "pdf_hash": "9ee8f99d03bb7c6e",
+   "pdf_lines": null
+  },
+  "501246": {
+   "first_seen": "12/15/2026",
+   "fields": {
+    "id": 41,
+    "jobId": 657208,
+    "rfqFile": null,
+    "jacketNumber": "501246",
+    "officeName": "Government Publishing and Print Procurement",
+    "quoteDueDate": "2026-12-16T11:00:00",
+    "datePosted": "2026-12-14T16:37:38",
+    "productType": "Envelopes",
+    "title": "#10 NON-WINDOW ENVELOPES, 10 cases of 2,500",
+    "totalQuantity": "25000",
+    "shipDeliveryDate": "2026-12-31T00:00:00",
+    "enterQuote": "501246",
+    "fRevised": "",
+    "isJacketStrapped": "false"
+   },
+   "open": true,
+   "last_seen": "12/15/2026",
+   "pdf_hash": "725bbd2c47fd030c",
+   "pdf_lines": null
+  },
+  "501247": {
+   "first_seen": "12/15/2026",
+   "fields": {
+    "id": 42,
+    "jobId": 657210,
+    "rfqFile": null,
+    "jacketNumber": "501247",
+    "officeName": "Government Publishing and Print Procurement",
+    "quoteDueDate": "2026-12-16T11:00:00",
+    "datePosted": "2026-12-14T16:23:34",
+    "productType": "Envelopes",
+    "title": "KRAFT ENVELOPE 6\"X9\", 10 BOXES OF 500",
+    "totalQuantity": "5000",
+    "shipDeliveryDate": "2026-12-31T00:00:00",
+    "enterQuote": "501247",
+    "fRevised": "",
+    "isJacketStrapped": "false"
+   },
+   "open": true,
+   "last_seen": "12/15/2026",
+   "pdf_hash": "3846a23fced7e572",
+   "pdf_lines": null
+  },
+  "472205": {
+   "first_seen": "12/15/2026",
+   "fields": {
+    "id": 44,
+    "jobId": 656751,
+    "rfqFile": null,
+    "jacketNumber": "472205",
+    "officeName": "Government Publishing and Print Procurement",
+    "quoteDueDate": "2026-12-16T12:00:00",
+    "datePosted": "2026-12-12T16:20:41",
+    "productType": "Other",
+    "title": "Eyewear ",
+    "totalQuantity": "750",
+    "shipDeliveryDate": "2027-02-26T00:00:00",
+    "enterQuote": "472205",
+    "fRevised": "",
+    "isJacketStrapped": "false"
+   },
+   "open": true,
+   "last_seen": "12/15/2026",
+   "pdf_hash": "40105bf359076414",
+   "pdf_lines": null
+  },
+  "501274": {
+   "first_seen": "12/15/2026",
+   "fields": {
+    "id": 45,
+    "jobId": 657238,
+    "rfqFile": null,
+    "jacketNumber": "501274",
+    "officeName": "Government Publishing and Print Procurement",
+    "quoteDueDate": "2026-12-16T13:00:00",
+    "datePosted": "2026-12-14T13:36:37",
+    "productType": "Envelopes",
+    "title": "KRAFT ENVELOPE - 12 X 16 ",
+    "totalQuantity": "2000",
+    "shipDeliveryDate": "2027-01-15T00:00:00",
+    "enterQuote": "501274",
+    "fRevised": "",
+    "isJacketStrapped": "false"
+   },
+   "open": true,
+   "last_seen": "12/15/2026",
+   "pdf_hash": "bf5294914ab7246c",
+   "pdf_lines": null
+  },
+  "472184": {
+   "first_seen": "12/15/2026",
+   "fields": {
+    "id": 47,
+    "jobId": 653711,
+    "rfqFile": null,
+    "jacketNumber": "472184",
+    "officeName": "Government Publishing and Print Procurement",
+    "quoteDueDate": "2026-12-16T14:00:00",
+    "datePosted": "2026-12-14T19:45:01",
+    "productType": "Other",
+    "title": "Headwear ",
+    "totalQuantity": "1500",
+    "shipDeliveryDate": "2027-02-26T00:00:00",
+    "enterQuote": "472184",
+    "fRevised": "",
+    "isJacketStrapped": "false"
+   },
+   "open": true,
+   "last_seen": "12/15/2026",
+   "pdf_hash": "8189ea517f0828d8",
    "pdf_lines": null
   }
  },
